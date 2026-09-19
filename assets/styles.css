@@ -145,26 +145,27 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   background-size: cover;
   background-position: center 8%;
   background-repeat: no-repeat;
-  opacity: 0.38;
+  opacity: 0.78;
   transform: scale(1.02);
-  filter: saturate(1.12);
+  filter: saturate(1.22) contrast(1.05);
   transition: opacity 0.4s ease, filter 0.4s ease;
 }
 
 [data-theme="dark"] .bg-art-canvas {
-  opacity: 0.46;
-  filter: saturate(1.18) brightness(0.92);
+  opacity: 0.58;
+  filter: saturate(1.24) brightness(0.95) contrast(1.05);
 }
 
-/* 人文纸质/暗夜渐变融合遮罩 (保证所有文字高清晰度可读) */
+/* 人文纸质/暗夜渐变融合遮罩 (保证二次元画质透出与文字高清晰度可读) */
 .bg-art-overlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(180deg,
-    rgba(250, 249, 245, 0.65) 0%,
-    rgba(250, 249, 245, 0.82) 360px,
-    rgba(250, 249, 245, 0.94) 750px,
-    var(--bg) 1050px,
+    rgba(250, 249, 245, 0.18) 0%,
+    rgba(250, 249, 245, 0.38) 280px,
+    rgba(250, 249, 245, 0.72) 580px,
+    rgba(250, 249, 245, 0.92) 860px,
+    var(--bg) 1100px,
     var(--bg) 100%
   );
   transition: background 0.4s ease;
@@ -172,9 +173,9 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 
 [data-theme="dark"] .bg-art-overlay {
   background: linear-gradient(180deg,
-    rgba(20, 20, 19, 0.48) 0%,
-    rgba(20, 20, 19, 0.74) 360px,
-    rgba(20, 20, 19, 0.92) 750px,
+    rgba(20, 20, 19, 0.35) 0%,
+    rgba(20, 20, 19, 0.58) 280px,
+    rgba(20, 20, 19, 0.84) 600px,
     var(--bg) 1050px,
     var(--bg) 100%
   );
@@ -482,6 +483,11 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   font-weight: 600;
   color: var(--ink);
   margin-bottom: 24px;
+  text-shadow: 0 1px 24px rgba(250, 249, 245, 0.95), 0 0 8px rgba(250, 249, 245, 0.85);
+}
+
+[data-theme="dark"] .hero h1 {
+  text-shadow: 0 2px 28px rgba(20, 20, 19, 0.95), 0 0 10px rgba(20, 20, 19, 0.85);
 }
 
 .hero .lead {
@@ -490,6 +496,11 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   color: var(--ink-soft);
   margin-bottom: 34px;
   max-width: 36em;
+  text-shadow: 0 1px 16px rgba(250, 249, 245, 0.9);
+}
+
+[data-theme="dark"] .hero .lead {
+  text-shadow: 0 1px 18px rgba(20, 20, 19, 0.9);
 }
 
 .hero-cta {
@@ -2973,25 +2984,27 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   .bg-art-canvas {
     background-image: url("bg-acg-mobile.jpg");
     background-position: center top;
-    opacity: 0.32;
+    opacity: 0.75;
+    filter: saturate(1.22) contrast(1.05);
   }
   [data-theme="dark"] .bg-art-canvas {
-    opacity: 0.40;
+    opacity: 0.55;
+    filter: saturate(1.24) brightness(0.95);
   }
   .bg-art-overlay {
     background: linear-gradient(180deg,
-      rgba(250, 249, 245, 0.60) 0%,
-      rgba(250, 249, 245, 0.84) 300px,
-      rgba(250, 249, 245, 0.95) 600px,
+      rgba(250, 249, 245, 0.20) 0%,
+      rgba(250, 249, 245, 0.42) 260px,
+      rgba(250, 249, 245, 0.82) 580px,
       var(--bg) 850px,
       var(--bg) 100%
     );
   }
   [data-theme="dark"] .bg-art-overlay {
     background: linear-gradient(180deg,
-      rgba(20, 20, 19, 0.48) 0%,
-      rgba(20, 20, 19, 0.75) 300px,
-      rgba(20, 20, 19, 0.92) 600px,
+      rgba(20, 20, 19, 0.35) 0%,
+      rgba(20, 20, 19, 0.60) 260px,
+      rgba(20, 20, 19, 0.88) 580px,
       var(--bg) 850px,
       var(--bg) 100%
     );
