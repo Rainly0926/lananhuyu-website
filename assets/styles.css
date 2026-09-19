@@ -457,8 +457,8 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
    Hero 区域 (Anthropic 文艺大标题 + 优雅排版)
    ============================================================ */
 .hero {
-  min-height: 680px;
-  padding-top: calc(var(--nav-h) + 68px);
+  min-height: 640px;
+  padding-top: 32px;
   padding-bottom: 96px;
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
@@ -624,55 +624,70 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 }
 
 /* ============================================================
-/* ============================================================
-   工会宗旨宣言条 (Guild Motto Bar)
+   工会宗旨置顶条 (Guild Motto Pill Banner)
    ============================================================ */
-.guild-motto-bar {
+.guild-motto-wrapper {
+  padding-top: calc(var(--nav-h) + 22px);
+  padding-bottom: 0;
   display: flex;
-  align-items: center;
   justify-content: center;
-  gap: 16px;
-  padding: 14px 24px;
-  margin-top: 20px;
-  margin-bottom: 0;
-  background: linear-gradient(90deg, transparent, var(--bg-card) 20%, var(--bg-card) 80%, transparent);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  text-align: center;
+  position: relative;
+  z-index: 10;
 }
 
-.guild-motto-icon {
+.guild-motto-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 22px;
+  background: var(--bg-card);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: all 0.25s var(--ease-out);
+}
+
+.guild-motto-pill:hover {
+  border-color: var(--accent);
+  box-shadow: 0 6px 24px rgba(217, 119, 87, 0.18);
+  transform: translateY(-1px);
+}
+
+.motto-icon {
   font-size: 11px;
   color: var(--accent);
   flex-shrink: 0;
-  opacity: 0.7;
 }
 
-.guild-motto-text {
-  font-family: var(--font-serif);
-  font-size: clamp(14px, 2vw, 16px);
-  color: var(--ink);
-  line-height: 1.6;
-  margin: 0;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 6px 10px;
-}
-
-.guild-motto-text strong {
-  color: var(--accent);
+.motto-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
   font-weight: 600;
-  font-style: normal;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  text-transform: uppercase;
+  background: var(--accent-soft);
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(217, 119, 87, 0.25);
+  flex-shrink: 0;
 }
 
-.guild-motto-sub {
-  font-family: var(--font-sans);
-  font-size: 12.5px;
-  color: var(--ink-muted);
-  font-weight: 400;
-  letter-spacing: 0.02em;
+.motto-divider {
+  color: var(--line-strong);
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+.motto-core {
+  font-family: var(--font-serif);
+  font-size: clamp(14px, 1.8vw, 16.5px);
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: 0.03em;
+  white-space: nowrap;
 }
 
 /* ============================================================
@@ -2984,7 +2999,7 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 
   .hero {
     min-height: auto;
-    padding-top: calc(var(--nav-h) + 40px);
+    padding-top: 24px;
     grid-template-columns: 1fr;
     gap: 48px;
   }
@@ -3001,7 +3016,10 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   .nav-submark { display: none; }
   .theme-name { display: none; }
   .theme-toggle-btn { padding: 0 9px; }
-  .hero { padding-bottom: 60px; }
+  .guild-motto-wrapper { padding-top: calc(var(--nav-h) + 14px); }
+  .guild-motto-pill { padding: 6px 14px; gap: 8px; max-width: 100%; }
+  .motto-core { font-size: 13.5px; }
+  .hero { padding-top: 20px; padding-bottom: 60px; }
   .hero h1 { font-size: clamp(34px, 10vw, 44px); }
   .hero .lead { font-size: 15px; }
   .hero-cta { display: grid; grid-template-columns: 1fr; width: 100%; }

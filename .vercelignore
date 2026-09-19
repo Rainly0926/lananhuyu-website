@@ -1,0 +1,8 @@
+scratch/
+docs/
+.DS_Store
+.impeccable/
+.superpowers/
+主播头像文件夹/
+*.bmp
+*.py
