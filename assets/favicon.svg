@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#FAF9F5"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#E6E0D5" stroke-width="2"/>
+  <!-- Leaf / Growth emblem in Indigo & Terracotta -->
+  <path d="M32 12C20.95 12 12 20.95 12 32c0 9.8 7.05 17.95 16.35 19.65V35.5h-5.2V28.5h5.2v-5.2c0-5.15 3.15-8 7.75-8 2.2 0 4.5.4 4.5.4v5h-2.55c-2.55 0-3.35 1.6-3.35 3.2v4.6h5.65l-.9 7h-4.75v16.15C44.95 49.95 52 41.8 52 32c0-11.05-8.95-20-20-20z" fill="#153359"/>
+  <circle cx="43" cy="21" r="5" fill="#D97757"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="ak-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="80" cy="80" r="76" fill="url(#ak-bg)" stroke="#06B6D4" stroke-width="2" stroke-opacity="0.8"/>
+  <circle cx="80" cy="80" r="70" fill="none" stroke="#27272A" stroke-width="1"/>
+
+  <!-- 罗德岛三角徽标 (Rhodes Island Triangle) -->
+  <g transform="translate(80, 56)">
+    <!-- 外倒三角 -->
+    <polygon points="0,26 -24,-18 24,-18" fill="none" stroke="#06B6D4" stroke-width="2.5"/>
+    <!-- 内部几何图形 -->
+    <polygon points="0,-10 -12,14 12,14" fill="#FAFAFA"/>
+    <!-- 警示切线 -->
+    <line x1="-16" y1="-2" x2="16" y2="-2" stroke="#06B6D4" stroke-width="1.5"/>
+  </g>
+
+  <!-- 中文：明日方舟 -->
+  <text x="80" y="116" text-anchor="middle" fill="#FAFAFA" font-family="'Plus Jakarta Sans', 'Noto Serif SC', sans-serif" font-weight="700" font-size="16" letter-spacing="2">明日方舟</text>
+  <!-- 英文：ARKNIGHTS -->
+  <text x="80" y="134" text-anchor="middle" fill="#06B6D4" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="9" letter-spacing="3">ARKNIGHTS</text>
+</svg>

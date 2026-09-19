@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="wq-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B0764"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="80" cy="80" r="76" fill="url(#wq-bg)" stroke="#A855F7" stroke-width="2" stroke-opacity="0.8"/>
+  <circle cx="80" cy="80" r="70" fill="none" stroke="#581C87" stroke-width="1"/>
+
+  <!-- 狂厄枷锁与禁闭者徽标 -->
+  <g transform="translate(80, 56)">
+    <circle cx="-12" cy="0" r="14" fill="none" stroke="#A855F7" stroke-width="2.5"/>
+    <circle cx="12" cy="0" r="14" fill="none" stroke="#C084FC" stroke-width="2.5"/>
+    <line x1="-12" y1="-14" x2="12" y2="14" stroke="#EF4444" stroke-width="2"/>
+    <circle cx="0" cy="0" r="4" fill="#FFFFFF"/>
+  </g>
+
+  <text x="80" y="116" text-anchor="middle" fill="#FFFFFF" font-family="'Noto Serif SC', serif" font-weight="700" font-size="16" letter-spacing="2">无期迷途</text>
+  <text x="80" y="134" text-anchor="middle" fill="#C084FC" font-family="'JetBrains Mono', monospace" font-weight="600" font-size="7.5" letter-spacing="1">PATH TO NOWHERE</text>
+</svg>

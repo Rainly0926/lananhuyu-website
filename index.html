@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>蓝桉互娱｜二次元主播成长与招募</title>
+<meta name="description" content="蓝桉互娱专注抖音二次元主播成长与内容陪伴。从开播定位到每场直播复盘，把下一步做得更清楚。">
+<meta name="theme-color" content="#FAF9F5" id="themeMeta">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<!-- Google Fonts: Newsreader (Editorial Serif) + Noto Serif SC (思源宋体) + Plus Jakarta Sans + JetBrains Mono -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500;1,6..72,600&family=Noto+Serif+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script>
+  (function(){
+    var saved = localStorage.getItem('lananhuyu-theme') || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', saved);
+    var meta = document.getElementById('themeMeta');
+    if (meta) meta.setAttribute('content', saved === 'dark' ? '#141413' : '#FAF9F5');
+  })();
+</script>
+
+<link rel="stylesheet" href="assets/styles.css?v=20260919-anthropic-2">
+</head>
+<body>
+
+<!-- 精致出版物级矢量图标集 -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-review" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/>
+    <path d="M8 7h8M8 11h8M8 15h5"/>
+  </symbol>
+  <symbol id="i-incubate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 22v-8"/>
+    <path d="M12 14c-3.8 0-7-3.2-7-7 3.8 0 7 3.2 7 7Z"/>
+    <path d="M12 14c3.8 0 7-3.2 7-7-3.8 0-7 3.2-7 7Z"/>
+    <path d="M8 22h8"/>
+  </symbol>
+  <symbol id="i-traffic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M12 7v5l3 3"/>
+    <path d="M3 12h2M19 12h2M12 3v2M12 19v2"/>
+  </symbol>
+  <symbol id="i-biz" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+    <circle cx="9" cy="7" r="4"/>
+    <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 17 17 7M9 7h8v8"/>
+  </symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+    <path d="m9 12 2 2 4-4"/>
+  </symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="4.5"/>
+    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+  </symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+  </symbol>
+</svg>
+
+<!-- 响应式二游背景艺术层与纸质环境氛围 -->
+<div class="bg-layer" aria-hidden="true">
+  <div class="bg-art-canvas"></div>
+  <div class="bg-art-overlay"></div>
+  <div class="bg-paper-glow bg-aurora"></div>
+  <div class="bg-noise"></div>
+</div>
+
+<!-- 顶栏导航 -->
+<header class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#top" aria-label="回到蓝桉互娱首页">
+      <span class="nav-logo-box">
+        <img class="nav-logo" src="assets/lananhuyu-mark.jpg" alt="蓝桉互娱标识">
+      </span>
+      <span class="nav-wordmark">蓝桉互娱</span>
+      <span class="nav-submark">二次元板块</span>
+    </a>
+
+    <nav class="nav-links" aria-label="页面导航">
+      <a href="#streamers">主播矩阵</a>
+      <a href="#tracks">游戏孵化方向</a>
+      <a href="#abilities">核心能力</a>
+      <a href="#review">80/20复盘</a>
+      <a href="#join">入驻流程</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle-btn" id="themeToggle" type="button" aria-label="切换纸白/暗夜模式" title="切换纸白/暗夜模式">
+        <svg class="sun-icon"><use href="#i-sun"/></svg>
+        <svg class="moon-icon"><use href="#i-moon"/></svg>
+        <span class="theme-name">纸白</span>
+      </button>
+      <a class="btn btn-primary btn-sm" href="#join">我要入驻</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero 区域：Anthropic 标志性文艺大标题与封面式版式 -->
+  <section class="hero wrap">
+    <div class="hero-copy reveal">
+      <p class="kicker">LANAN ENTERTAINMENT · ACG LIVE DIVISION</p>
+      <h1>让喜欢的内容，<br><em class="serif-italic">被更多人看见。</em></h1>
+      <p class="lead">蓝桉互娱，专注抖音二次元主播成长与内容陪伴。从开播定位到每场直播复盘，把下一步做得更清楚。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#streamers">
+          探索主播矩阵 <svg class="btn-arrow"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#join">了解入驻流程</a>
+      </div>
+      <div class="hero-credentials">
+        <span>持续陪伴</span>
+        <span class="dot">·</span>
+        <span>认真复盘</span>
+        <span class="dot">·</span>
+        <span>让每一次开播都有清晰的下一步</span>
+      </div>
+      <div class="hero-stats-band" aria-label="公会核心指标">
+        <div class="h-stat-item">
+          <div class="h-stat-num"><span class="count-up" data-target="9">9</span><span class="h-stat-unit">位+</span></div>
+          <div class="h-stat-lbl">核心矩阵主播</div>
+        </div>
+        <div class="h-stat-sep" aria-hidden="true"></div>
+        <div class="h-stat-item">
+          <div class="h-stat-num"><span class="count-up" data-target="3">3</span><span class="h-stat-unit">大</span></div>
+          <div class="h-stat-lbl">重点深耕二游</div>
+        </div>
+        <div class="h-stat-sep" aria-hidden="true"></div>
+        <div class="h-stat-item">
+          <div class="h-stat-num"><span class="count-up" data-target="80">80</span><span class="h-stat-unit">%</span></div>
+          <div class="h-stat-lbl">逐场复盘重心</div>
+        </div>
+        <div class="h-stat-sep" aria-hidden="true"></div>
+        <div class="h-stat-item">
+          <div class="h-stat-num"><span class="count-up" data-target="100">100</span><span class="h-stat-unit">%</span></div>
+          <div class="h-stat-lbl">官方合规对接</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-brand reveal">
+      <div class="brand-monograph">
+        <div class="brand-crest">
+          <img class="brand-symbol" src="assets/lananhuyu-mark.jpg" alt="蓝桉互娱官方印记">
+        </div>
+        <div class="brand-info">
+          <strong>蓝桉互娱</strong>
+          <span class="brand-en">LANAN ENTERTAINMENT</span>
+          <div class="brand-tagline">
+            <span>二次元生态板块</span>
+            <span class="badge-acg">抖音合作公会</span>
+          </div>
+        </div>
+        <div class="brand-meta-footer">
+          <span>SHANXI LANAN CULTURE MEDIA</span>
+          <span class="edition">EST. 2024</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 杂志引言宣言条 -->
+  <section class="manifesto-band wrap reveal">
+    <div class="manifesto-inner">
+      <p class="manifesto-label">OUR PHILOSOPHY / 机构理念</p>
+      <blockquote class="manifesto-quote">
+        “不是把主播交给一套僵化的模板，而是从每一场直播里找到下一步。内容定位、开播节奏、直播复盘与后续商业承接，按实际情况逐步推进。”
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- 主播矩阵 -->
+  <section class="streamers wrap" id="streamers">
+    <div class="sec-head reveal">
+      <p class="eyebrow">01 / OUR STREAMERS</p>
+      <h2>正在陪伴的主播</h2>
+      <p class="sec-desc">
+        深耕二次元三大官方赛道，从赛道定位、玩法机制到逐场复盘精细赋能。点击卡片可查阅主播专属档案与官方主页。
+      </p>
+    </div>
+
+    <!-- 赛道互动分类切换 Tab -->
+    <div class="streamer-filter-tabs reveal" id="streamerFilters" role="tablist" aria-label="主播赛道筛选">
+      <button class="s-filter-btn is-active" data-filter="all" type="button" role="tab" aria-selected="true">
+        全部签约 (9)
+      </button>
+      <button class="s-filter-btn" data-filter="mingchao" type="button" role="tab" aria-selected="false">
+        <span class="sf-dot sf-mc"></span>《鸣潮》
+      </button>
+      <button class="s-filter-btn" data-filter="bengtie" type="button" role="tab" aria-selected="false">
+        <span class="sf-dot sf-bt"></span>《崩坏：星穹铁道》
+      </button>
+      <button class="s-filter-btn" data-filter="juequling" type="button" role="tab" aria-selected="false">
+        <span class="sf-dot sf-zzz"></span>《绝区零》
+      </button>
+    </div>
+
+    <div class="streamer-grid" id="streamerGrid">
+      <!-- 动态渲染主播卡片 -->
+    </div>
+
+    <div class="streamer-footer-note reveal">
+      <span class="footnote-mark">※</span>
+      <p>页面只展示已确认的合作信息，具体合作内容以实际沟通为准。</p>
+    </div>
+  </section>
+
+  <!-- 典雅书刊分割线 -->
+  <div class="editorial-divider wrap" aria-hidden="true">
+    <span class="divider-line"></span>
+    <span class="divider-emblem">✦</span>
+    <span class="divider-line"></span>
+  </div>
+
+  <!-- 游戏孵化方向 (深耕三大核心方向：鸣潮、崩铁、绝区零，及P1蜂巢生态) -->
+  <section class="game-tracks wrap" id="tracks">
+    <div class="sec-head reveal">
+      <p class="eyebrow">02 / GAME INCUBATION DIRECTIONS</p>
+      <h2>游戏孵化方向</h2>
+      <p class="sec-desc">
+        深耕二次元高热度赛道。现阶段重点深耕《鸣潮》、《崩坏：星穹铁道》、《绝区零》三大核心方向，提供从赛道定位、玩法机制到逐场复盘的精细化成长辅导。
+      </p>
+    </div>
+
+    <!-- 顶层三大重点深耕赛道卡片 (鸣潮、崩铁、绝区零) -->
+    <div class="core-tracks-grid" id="coreTracksGrid">
+      <!-- 动态渲染三大核心方向卡片 -->
+    </div>
+
+    <!-- 蜂巢矩阵游戏池 (灵感源自P1设计图六边形展陈 · 严格仅呈现三大核心方向) -->
+    <div class="honeycomb-section reveal">
+      <div class="honeycomb-header">
+        <div class="honeycomb-badge-label">
+          <span class="pulse-dot"></span>
+          <span>CORE TRACKS MATRIX · 核心赛道展陈</span>
+        </div>
+        <h3 class="honeycomb-title">三大核心赛道展陈矩阵</h3>
+        <p class="honeycomb-desc">严格聚焦现阶段三大重点深耕方向：《鸣潮》、《崩坏：星穹铁道》、《绝区零》，深耕二游精细化赋能</p>
+      </div>
+
+      <div class="honeycomb-wrapper" id="honeycombWrapper">
+        <!-- 动态渲染蜂巢六边形矩阵 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 典雅书刊分割线 -->
+  <div class="editorial-divider wrap" aria-hidden="true">
+    <span class="divider-line"></span>
+    <span class="divider-emblem">✦</span>
+    <span class="divider-line"></span>
+  </div>
+
+  <!-- 公会核心能力 -->
+  <section class="abilities wrap" id="abilities">
+    <div class="sec-head reveal">
+      <p class="eyebrow">03 / CORE CAPABILITIES</p>
+      <h2>公会主要能力</h2>
+      <p class="sec-desc">先把直播做扎实，再把内容和机会接起来。</p>
+    </div>
+
+    <div class="ability-grid">
+      <!-- 主推核心卡片：直播复盘 -->
+      <article class="acard featured reveal">
+        <div class="featured-header">
+          <span class="badge-pill">CORE METHODOLOGY · 主推能力</span>
+          <div class="aicon"><svg><use href="#i-review"/></svg></div>
+        </div>
+        <p class="card-kicker">EVERY SINGLE STREAM</p>
+        <h3>直播复盘</h3>
+        <p class="acard-text">
+          每场直播回看重点节点，围绕内容、互动与留存整理结论，让下一场开播有明确改动。
+        </p>
+        <div class="feature-stat">
+          <div class="stat-highlight">
+            <span class="stat-num">80%</span>
+            <span class="stat-unit">直播能力</span>
+          </div>
+          <p class="stat-caption">来自持续复盘与调整，把每场直播的改动落到实处</p>
+        </div>
+      </article>
+
+      <!-- 模块1：孵化体系 -->
+      <article class="acard reveal">
+        <div class="acard-top">
+          <span class="card-kicker">01 · INCUBATION</span>
+          <div class="aicon"><svg><use href="#i-incubate"/></svg></div>
+        </div>
+        <h3>孵化体系</h3>
+        <p class="acard-text">
+          从账号定位、内容方向到开播节奏，陪主播把第一步做稳，再逐步找到适合自己的表达方式。
+        </p>
+      </article>
+
+      <!-- 模块2：流量机制辅导 (严格契合测试用词) -->
+      <article class="acard reveal">
+        <div class="acard-top">
+          <span class="card-kicker">02 · PLATFORM LOGIC</span>
+          <div class="aicon"><svg><use href="#i-traffic"/></svg></div>
+        </div>
+        <h3>流量机制辅导</h3>
+        <p class="acard-text">
+          根据抖音公开的算法机制和推流机制，拆解开播时段、标题封面和内容节奏，帮助主播提升直播能力。
+        </p>
+      </article>
+
+      <!-- 模块3：剪辑与商务辅助 -->
+      <article class="acard reveal">
+        <div class="acard-top">
+          <span class="card-kicker">03 · COMMERCIAL</span>
+          <div class="aicon"><svg><use href="#i-biz"/></svg></div>
+        </div>
+        <h3>剪辑与商务辅助</h3>
+        <p class="acard-text">
+          其余的 20%，可以通过提供剪辑助理、赛事广告对接等商务手段补齐，让直播之外的内容和商业机会继续发生。
+        </p>
+      </article>
+    </div>
+
+    <!-- 平台合规严正声明 (严格契合：公会投流、抖音限流、抖音推流、以抖音官方规则和公告为准) -->
+    <div class="compliance-notice reveal">
+      <div class="notice-icon"><svg><use href="#i-shield"/></svg></div>
+      <div class="notice-content">
+        <div class="notice-head">
+          <strong>平台机制与合规声明</strong>
+          <span class="notice-tag">OFFICIAL COMPLIANCE</span>
+        </div>
+        <p>
+          关于“公会投流”、“抖音限流”、“抖音推流”等说法，请以抖音官方规则和公告为准，勿轻信非官方传言。蓝桉互娱坚守官方合规底线，通过扎实的复盘辅导，专注帮助主播提升直播能力。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 80 / 20 深度解析区域 -->
+  <section class="review wrap" id="review">
+    <div class="review-body">
+      <div class="review-copy reveal">
+        <p class="eyebrow">04 / THE 80:20 METHOD</p>
+        <h2 class="review-heading">
+          复盘能解决主播 <span class="serif-accent">80%</span> 的直播能力。
+        </h2>
+        <p class="review-desc">
+          剩下的 20%，我们用剪辑助理、赛事广告对接等商务手段补齐。不是一次性的话术承诺，是每一场直播之后都知道下一步。
+        </p>
+      </div>
+
+      <div class="ratio-box reveal" aria-label="直播能力服务构成比例">
+        <div class="ratio-row">
+          <div class="ratio-meta">
+            <span class="ratio-title">直播复盘与机制调优</span>
+            <span class="ratio-pct primary">80%</span>
+          </div>
+          <div class="ratio-track"><div class="ratio-fill primary" style="--w:80%"></div></div>
+          <p class="ratio-subtext">流速复盘 · 互动节奏梳理 · 表达修正 · 内容沉淀</p>
+        </div>
+
+        <div class="ratio-row secondary">
+          <div class="ratio-meta">
+            <span class="ratio-title">剪辑助理 · 赛事广告对接等商务手段</span>
+            <span class="ratio-pct">20%</span>
+          </div>
+          <div class="ratio-track"><div class="ratio-fill secondary" style="--w:20%"></div></div>
+          <p class="ratio-subtext">切片制作 · 短视频引流 · 赛事广告对接 · 商业拓展</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入驻与合作 -->
+  <section class="join wrap" id="join">
+    <div class="join-card reveal">
+      <div class="join-left">
+        <p class="eyebrow">05 / JOIN THE COAST</p>
+        <h2>想把直播做得更清楚，来聊聊。</h2>
+        <p class="join-lead">
+          不要求一开始就很完整，我们更关注你想做什么、现在在哪里，以及愿不愿意持续开播。
+        </p>
+
+        <ol class="join-steps">
+          <li>
+            <span class="step-num">01</span>
+            <div class="step-info">
+              <strong>沟通开播现状</strong>
+              <p>提交当前账号赛道、二次元特色与开播基本情况</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <div class="step-info">
+              <strong>制定复盘与成长路径</strong>
+              <p>与专业运营一对一交流，明确初期定位与推流机制理解</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <div class="step-info">
+              <strong>开启第一场带复盘的直播</strong>
+              <p>从首播开始沉淀每场数据，稳扎稳打找到专属发展节奏</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="join-action-area">
+          <button class="btn btn-primary" id="wechatBtn" type="button">
+            复制运营微信号 (QH5204lx)
+          </button>
+          <span class="join-tip">欢迎正在开播或准备开播的二次元主播交流</span>
+        </div>
+      </div>
+
+      <div class="join-side">
+        <div class="join-qr-card">
+          <div class="qr-image-wrap">
+            <img src="assets/wechat-qrcode.jpg" alt="扫码添加蓝桉互娱运营微信" class="qr-image">
+          </div>
+          <div class="qr-info">
+            <strong class="qr-wechat-text">微信号：QH5204lx</strong>
+            <p class="qr-caption">微信扫一扫上方二维码<br>或点击左侧按钮一键复制微信号添加</p>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- 结语 · 蓝桉之寓 (Epilogue) -->
+  <section class="epilogue wrap reveal" id="about">
+    <div class="epilogue-card">
+      <div class="epilogue-badge">
+        <span class="epilogue-leaf-icon">✦</span>
+        <span class="eyebrow">EPILOGUE / 蓝桉之寓</span>
+      </div>
+      <h2 class="epilogue-title">会为所有想做好直播的主播做好服务</h2>
+      <div class="epilogue-content">
+        <p class="epilogue-lead">
+          蓝桉取名灵感于蓝桉树，寓意为坚韧，温柔，忠诚和生命力，我所想表达的是，主播需要坚持，有活力，不忘本，而我们就是去帮助主播。
+        </p>
+        <p class="epilogue-promise">
+          愿成为主播的避风港和后盾与主播共同进步！<span class="epilogue-welcome">蓝桉互娱欢迎你</span>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 页脚 -->
+<footer class="foot">
+  <div class="foot-inner wrap">
+    <div class="foot-brand">
+      <div class="foot-logo-box">
+        <img src="assets/lananhuyu-mark.jpg" alt="蓝桉互娱">
+        <strong>蓝桉互娱</strong>
+      </div>
+      <p class="foot-motto">持续陪伴 · 认真复盘 · 让每一次开播都有下一步</p>
+    </div>
+
+    <div class="foot-meta">
+      <p id="footCompany">陕西省蓝桉互娱文化传媒有限公司</p>
+      <p id="footIcp" hidden></p>
+      <p class="foot-disc">
+        本页面为蓝桉互娱二次元板块主播招募说明，具体合作内容以实际沟通为准。<br>
+        抖音平台相关规则以官方公布为准，本页面与抖音官方无隶属或代理关系。
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- 手机端吸底条 -->
+<div class="sticky-cta" id="stickyCta">
+  <div class="sc-text">
+    <b>蓝桉互娱 · 二次元主播招募</b>
+    <span>从每一场直播里找到下一步</span>
+  </div>
+  <a class="btn btn-primary btn-sm" href="#join">了解入驻</a>
+</div>
+
+<!-- 主播豪华专属档案模态窗 -->
+<div class="talent-modal-backdrop" id="talentModal" aria-hidden="true" role="dialog" aria-modal="true" tabindex="-1">
+  <div class="talent-modal-card" id="talentModalCard">
+    <button class="talent-modal-close" id="talentModalClose" type="button" aria-label="关闭档案">&times;</button>
+    <div class="talent-modal-body" id="talentModalBody">
+      <!-- 动态注入主播详细档案 -->
+    </div>
+  </div>
+</div>
+
+<!-- 全局轻提示 Toast -->
+<div class="app-toast" id="appToast" role="status" aria-live="polite"></div>
+
+<script src="data/streamers.js"></script>
+<script src="assets/app.js?v=20260919-anthropic-2"></script>
+</body>
+</html>

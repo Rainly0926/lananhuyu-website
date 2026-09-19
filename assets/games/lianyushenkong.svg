@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="ly-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4C0519"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="ly-rose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="80" cy="80" r="76" fill="url(#ly-bg)" stroke="url(#ly-rose)" stroke-width="2" stroke-opacity="0.8"/>
+  <circle cx="80" cy="80" r="70" fill="none" stroke="#831843" stroke-width="1"/>
+
+  <!-- 双星环轨与流星光芒 -->
+  <g transform="translate(80, 56)">
+    <ellipse cx="0" cy="0" rx="24" ry="9" fill="none" stroke="url(#ly-rose)" stroke-width="1.8" transform="rotate(-30)"/>
+    <ellipse cx="0" cy="0" rx="24" ry="9" fill="none" stroke="#DDD6FE" stroke-width="1.8" transform="rotate(30)"/>
+    <circle cx="0" cy="0" r="4.5" fill="#FFFFFF"/>
+    <path d="M0 -14 L2 0 L0 14 L-2 0 Z" fill="#FDA4AF"/>
+  </g>
+
+  <text x="80" y="116" text-anchor="middle" fill="#FFFFFF" font-family="'Noto Serif SC', serif" font-weight="700" font-size="16" letter-spacing="2">恋与深空</text>
+  <text x="80" y="134" text-anchor="middle" fill="#FDA4AF" font-family="'Newsreader', serif" font-style="italic" font-weight="500" font-size="8.5" letter-spacing="1">LOVE AND DEEPSPACE</text>
+</svg>

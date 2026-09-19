@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120"
+     width="1440" height="120" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wv" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#22D3EE" stop-opacity=".10"/>
+      <stop offset="50%"  stop-color="#3B82F6" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity=".10"/>
+    </linearGradient>
+  </defs>
+  <!-- 后层：更缓的浪 -->
+  <path d="M0 74 C 220 104, 420 34, 660 62 C 900 90, 1080 30, 1260 58 C 1350 72, 1400 60, 1440 66 L1440 120 L0 120 Z"
+        fill="url(#wv)" opacity=".65"/>
+  <!-- 前层：主浪线 -->
+  <path d="M0 88 C 200 58, 400 112, 620 86 C 840 60, 1020 110, 1240 84 C 1340 72, 1400 84, 1440 78"
+        fill="none" stroke="#67E8F9" stroke-opacity=".45" stroke-width="1.6"/>
+  <path d="M0 88 C 200 58, 400 112, 620 86 C 840 60, 1020 110, 1240 84 C 1340 72, 1400 84, 1440 78 L1440 120 L0 120 Z"
+        fill="url(#wv)"/>
+</svg>

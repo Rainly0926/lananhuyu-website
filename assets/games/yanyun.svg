@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="yy-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C1917"/>
+      <stop offset="100%" stop-color="#292524"/>
+    </linearGradient>
+    <linearGradient id="yy-jade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A7F3D0"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="80" cy="80" r="76" fill="url(#yy-bg)" stroke="#10B981" stroke-width="2" stroke-opacity="0.8"/>
+  <circle cx="80" cy="80" r="70" fill="none" stroke="#44403C" stroke-width="1"/>
+
+  <!-- 武侠古钟编钟与剑穗流光 -->
+  <g transform="translate(80, 56)">
+    <!-- 编钟轮廓 -->
+    <path d="M-14 -16 L14 -16 L18 12 L-18 12 Z" fill="none" stroke="url(#yy-jade)" stroke-width="2"/>
+    <line x1="-12" y1="-8" x2="12" y2="-8" stroke="#10B981" stroke-width="1.2"/>
+    <line x1="-14" y1="2" x2="14" y2="2" stroke="#10B981" stroke-width="1.2"/>
+    <circle cx="0" cy="18" r="3" fill="#FDE047"/>
+    <line x1="0" y1="12" x2="0" y2="24" stroke="#FDE047" stroke-width="1.5"/>
+  </g>
+
+  <text x="80" y="116" text-anchor="middle" fill="#FFFFFF" font-family="'Noto Serif SC', serif" font-weight="700" font-size="15" letter-spacing="1.5">燕云十六声</text>
+  <text x="80" y="134" text-anchor="middle" fill="#A7F3D0" font-family="'JetBrains Mono', monospace" font-weight="600" font-size="7.5" letter-spacing="1">WHERE WINDS MEET</text>
+</svg>

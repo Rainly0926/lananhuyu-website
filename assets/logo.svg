@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 180" width="620" height="180" role="img" aria-label="蓝桉互娱 占位标志">
+  <defs>
+    <linearGradient id="lg-mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="45%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="lg-text" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F0F6FF"/>
+      <stop offset="100%" stop-color="#BFD6FF"/>
+    </linearGradient>
+    <linearGradient id="lg-wave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity=".95"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity=".35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 图标：圆环 + 岸线波浪 -->
+  <g transform="translate(14,30)">
+    <circle cx="60" cy="60" r="56" fill="none" stroke="url(#lg-mark)" stroke-width="2.5" stroke-opacity=".55"/>
+    <circle cx="60" cy="60" r="46" fill="none" stroke="url(#lg-mark)" stroke-width="1" stroke-opacity=".28"/>
+    <path d="M8 70 C 26 46, 44 92, 62 68 C 80 44, 98 90, 112 66 L112 106 C 94 122, 26 122, 8 106 Z"
+          fill="url(#lg-wave)" opacity=".9"/>
+    <path d="M8 70 C 26 46, 44 92, 62 68 C 80 44, 98 90, 112 66"
+          fill="none" stroke="#A5F3FC" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="88" cy="36" r="3.5" fill="#E0F2FE"/>
+  </g>
+
+  <!-- 字标 -->
+  <text x="152" y="82" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif"
+        font-size="52" font-weight="700" letter-spacing="6" fill="url(#lg-text)">蓝桉互娱</text>
+  <text x="154" y="116" font-family="'SF Mono',Menlo,Consolas,monospace"
+        font-size="12.5" letter-spacing="3.4" fill="#7C8CA8">BLUE COAST ENTERTAINMENT</text>
+  <line x1="154" y1="130" x2="196" y2="130" stroke="#22D3EE" stroke-width="2" stroke-opacity=".8"/>
+  <text x="206" y="135" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif"
+        font-size="14" letter-spacing="2" fill="#67E8F9">二次元板块</text>
+</svg>

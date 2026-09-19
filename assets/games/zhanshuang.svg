@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="zs-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="zs-red" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="80" cy="80" r="76" fill="url(#zs-bg)" stroke="url(#zs-red)" stroke-width="2" stroke-opacity="0.8"/>
+  <circle cx="80" cy="80" r="70" fill="none" stroke="#475569" stroke-width="1"/>
+
+  <!-- 空中花园机械双羽印记 -->
+  <g transform="translate(80, 56)">
+    <path d="M-22 -14 L-6 -22 L-10 18 L-26 8 Z" fill="url(#zs-red)"/>
+    <path d="M22 -14 L6 -22 L10 18 L26 8 Z" fill="url(#zs-red)"/>
+    <polygon points="0,-16 -4,14 4,14" fill="#FFFFFF"/>
+    <circle cx="0" cy="0" r="3" fill="#E11D48"/>
+  </g>
+
+  <text x="80" y="116" text-anchor="middle" fill="#FFFFFF" font-family="'Noto Serif SC', serif" font-weight="700" font-size="15" letter-spacing="2">战双帕弥什</text>
+  <text x="80" y="134" text-anchor="middle" fill="#FB7185" font-family="'JetBrains Mono', monospace" font-weight="600" font-size="7.5" letter-spacing="1">PUNISHING: GRAY RAVEN</text>
+</svg>
