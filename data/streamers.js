@@ -30,11 +30,11 @@ window.STREAMERS = [
     fans: '3.5w+',
     avatar: 'assets/avatars/02.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAASCuKFvRProSJyUVIoFELYBNIrxZLGamWCa_zjn-xeWBfwWsWVCyxeI8_FNfeh7FU?from_tab_name=main',
-    hue: 232,
-    gameTrack: 'bengtie',
-    gameName: '崩坏：星穹铁道',
-    styleTag: '银河探索 · 剧情浸润',
-    bio: '聚焦《崩坏：星穹铁道》主线支线深度体验与世界观拆解，嗓音清亮沉浸感强，陪伴感与弹幕氛围出色。'
+    hue: 196,
+    gameTrack: 'mingchao',
+    gameName: '鸣潮',
+    styleTag: '大世界探索 · 剧情浸润',
+    bio: '聚焦《鸣潮》索拉利斯大世界深度探索与主线剧情沉浸，嗓音清亮治愈，陪伴感与弹幕氛围出色。'
   },
   {
     name: '晔冬',
@@ -42,11 +42,11 @@ window.STREAMERS = [
     fans: '2.5w+',
     avatar: 'assets/avatars/03.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAAB52MqCSJTNJOKwoRdW2oQ7jHJCW_M7MFnrNW4F5RGbfKXSo-gP3k4lQdGaPQ_USb?from_tab_name=main&vid=7683841790545235226',
-    hue: 198,
-    gameTrack: 'juequling',
-    gameName: '绝区零',
-    styleTag: '都市潮酷 · 极限连携',
-    bio: '专注《绝区零》街区潮酷互动与新角色操作评测，节奏把控稳健，擅长粉丝互动与直播氛围带动。'
+    hue: 190,
+    gameTrack: 'mingchao',
+    gameName: '鸣潮',
+    styleTag: '极速连携 · 战斗身法',
+    bio: '专注《鸣潮》高燃角色连携与动作身法，节奏把控稳健，擅长高频粉丝互动与直播氛围带动。'
   },
   {
     name: '澈澈',
@@ -57,7 +57,7 @@ window.STREAMERS = [
     hue: 198,
     gameTrack: 'mingchao',
     gameName: '鸣潮',
-    styleTag: '全息速通 · 连携走位',
+    styleTag: '全息速通 · 极限走位',
     bio: '以极佳操作走位与全息挑战速通见长，直播风格爽快利落，深得动作二游硬核核心玩家认可。'
   },
   {
@@ -66,11 +66,11 @@ window.STREAMERS = [
     fans: '1w+',
     avatar: 'assets/avatars/05.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAAjc9iBYbAywtEYXWkivWagx9XQx8Th_UOFl43SteOXdM?from_tab_name=main',
-    hue: 244,
-    gameTrack: 'juequling',
-    gameName: '绝区零',
-    styleTag: '零号空洞 · 幽默解说',
-    bio: '专攻《绝区零》零号空洞极限肉鸽玩法与趣味梗文化，互动妙语连珠，直播间弹幕密度长期名列前茅。'
+    hue: 208,
+    gameTrack: 'mingchao',
+    gameName: '鸣潮',
+    styleTag: '深塔挑战 · 幽默解说',
+    bio: '专攻《鸣潮》逆境深塔挑战与趣味梗文化，互动妙语连珠，直播间弹幕密度长期名列前茅。'
   },
   {
     name: '小土豆',
@@ -78,11 +78,11 @@ window.STREAMERS = [
     fans: '1w+',
     avatar: 'assets/avatars/06.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAAJNJoJ9b9yCg2IcsGTdi7m_kEMmiJYGi37GuBNP4MuQ6DVEkADre_5C4hF6PYR-Nv?from_tab_name=main',
-    hue: 190,
-    gameTrack: 'bengtie',
-    gameName: '崩坏：星穹铁道',
-    styleTag: '卡池抽取 · 配队调优',
-    bio: '主打星穹铁道新卡池前瞻抽取、差分宇宙多元流派拆解，亲和力极强，是公认的萌新友好型陪伴主播。'
+    hue: 192,
+    gameTrack: 'mingchao',
+    gameName: '鸣潮',
+    styleTag: '共鸣养成 · 萌新辅导',
+    bio: '主打《鸣潮》新角色抽取规划、声骸培养与大世界跑图答疑，亲和力极强，是公认的萌新友好型陪伴主播。'
   },
   {
     name: '狼颜知己',
@@ -90,11 +90,11 @@ window.STREAMERS = [
     fans: '2w+',
     avatar: 'assets/avatars/07.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAA9klNarDqgqhk0B-j-MgQBLmhG8YUXlocZBdaDfAKxF8?from_tab_name=main',
-    hue: 224,
-    gameTrack: 'mingchao',
-    gameName: '鸣潮',
-    styleTag: '大世界探索 · 剧情考据',
-    bio: '热衷《鸣潮》索拉利斯大世界 100% 探索与版本支线考据，声线沉稳治愈，陪伴感与长线留存表现优异。'
+    hue: 45,
+    gameTrack: 'juequling',
+    gameName: '绝区零',
+    styleTag: '都市街区 · 零号空洞',
+    bio: '深耕《绝区零》新艾利都街区探索与零号空洞攻坚，声线沉稳治愈，陪伴感与长线留存表现优异。'
   },
   {
     name: '淡蓝君',
@@ -102,7 +102,7 @@ window.STREAMERS = [
     fans: '3w+',
     avatar: 'assets/avatars/08.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAAuybatW8zT5YidurxFJBVsXZ8yNSEHNquKBh1gXhI_xw?from_tab_name=main',
-    hue: 210,
+    hue: 35,
     gameTrack: 'bengtie',
     gameName: '崩坏：星穹铁道',
     styleTag: '混沌回忆 · 平民配队',
@@ -114,11 +114,11 @@ window.STREAMERS = [
     fans: '1.5w+',
     avatar: 'assets/avatars/09.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAATiMc1e27EPmMPI1Ka6iL7dzwOBfJsmjl2OVAe1uZXf4Ni3GhAHofA3EXAjfIRwtn?from_tab_name=main',
-    hue: 236,
-    gameTrack: 'juequling',
-    gameName: '绝区零',
-    styleTag: '潮酷音画 · 剧情漫谈',
-    bio: '融合《绝区零》潮酷音乐与角色幕后故事，擅长营造治愈惬意的开播环境，粉丝互动率与灯牌留存度稳居前列。'
+    hue: 28,
+    gameTrack: 'bengtie',
+    gameName: '崩坏：星穹铁道',
+    styleTag: '星轨漫游 · 剧情漫谈',
+    bio: '沉浸《崩坏：星穹铁道》宏大银河叙事与角色世界观，擅长营造治愈惬意的开播环境，粉丝互动率与灯牌留存度稳居前列。'
   },
 ];
 
