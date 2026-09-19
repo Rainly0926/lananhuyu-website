@@ -104,7 +104,7 @@
           '<div class="scard-top">' +
             '<span class="sindex">NO.' + num + ' / ' + total + '</span>' +
             '<div class="scard-top-right">' +
-              '<span class="stag"><span class="stag-dot">✦</span>' + esc(s.gameName || s.tag || '二次元赛道') + '</span>' +
+              '<span class="stag"><span class="stag-dot">✦</span>' + esc(s.gameName || s.tag || '二游赛道') + '</span>' +
               '<span class="audio-equalizer" title="直播声波律动" aria-hidden="true">' +
                 '<span class="a-bar"></span><span class="a-bar"></span><span class="a-bar"></span>' +
               '</span>' +
@@ -273,7 +273,7 @@
             (streamer.fans ? '<span class="s-fans-pill"><span class="fans-fire">🔥</span>粉丝 ' + esc(streamer.fans.replace(/^粉丝\s*/, '')) + '</span>' : '') +
           '</div>' +
           '<div class="modal-badges-row">' +
-            '<span class="m-badge-game">✦ ' + esc(streamer.gameName || '二次元') + '方向</span>' +
+            '<span class="m-badge-game">✦ ' + esc(streamer.gameName || '二游') + '方向</span>' +
             (streamer.styleTag ? '<span class="m-badge-style">' + esc(streamer.styleTag) + '</span>' : '') +
           '</div>' +
           '<p class="modal-corp-tag">✔ 陕西省蓝桉互娱文化传媒有限公司 · 独家签约主播</p>' +
@@ -281,7 +281,7 @@
       '</div>' +
       '<div class="modal-bio-card">' +
         '<h4>主播定位与内容特色</h4>' +
-        '<p>' + esc(streamer.bio || '蓝桉互娱重点深耕二次元赛道主播，秉持高留存陪伴与逐场复盘成长路线。') + '</p>' +
+        '<p>' + esc(streamer.bio || '蓝桉互娱重点深耕二游赛道主播，秉持高留存陪伴与逐场复盘成长路线。') + '</p>' +
       '</div>' +
       '<div class="modal-highlights-grid">' +
         '<div class="m-hl-item">' +

@@ -156,7 +156,7 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   filter: saturate(1.24) brightness(0.95) contrast(1.05);
 }
 
-/* 人文纸质/暗夜渐变融合遮罩 (保证二次元画质透出与文字高清晰度可读) */
+/* 人文纸质/暗夜渐变融合遮罩 (保证二游画质透出与文字高清晰度可读) */
 .bg-art-overlay {
   position: absolute;
   inset: 0;
