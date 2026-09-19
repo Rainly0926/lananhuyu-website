@@ -196,10 +196,21 @@
   /* ---------- 主播赛道切换 Tab & 专属光环境联动 (Feature 7) ---------- */
   function bindTrackFilters() {
     var tabs = document.querySelectorAll('.s-filter-btn');
+    var indicator = document.getElementById('tabIndicatorText');
     if (!tabs.length) return;
+
+    var trackLabels = {
+      all: '当前展示：全部签约主播矩阵（9位在约二游创作者）',
+      mingchao: '✦ 当前赛道：库洛游戏《鸣潮》专区 · 6位在约高能主播 ✦',
+      bengtie: '✦ 当前赛道：米哈游《崩坏：星穹铁道》专区 · 2位在约高能主播 ✦',
+      juequling: '✦ 当前赛道：米哈游《绝区零》专区 · 1位在约高能主播 ✦'
+    };
 
     // 初始化赛道光环境
     document.documentElement.setAttribute('data-active-track', currentTrack || 'all');
+    if (indicator && trackLabels[currentTrack]) {
+      indicator.textContent = trackLabels[currentTrack];
+    }
 
     tabs.forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -209,6 +220,11 @@
 
         // 全局动态联动赛道光环境属性
         document.documentElement.setAttribute('data-active-track', currentTrack);
+
+        // 动态更新赛道指示条
+        if (indicator && trackLabels[currentTrack]) {
+          indicator.textContent = trackLabels[currentTrack];
+        }
 
         tabs.forEach(function (t) {
           var active = t === btn;

@@ -809,64 +809,234 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   padding-bottom: 96px;
 }
 
-/* 主播赛道切换 Tab (Track Filter Tabs) */
+/* 主播区域背景环境光 (Section Ambient Glow - Feature 7) */
+.streamers {
+  position: relative;
+  isolation: isolate;
+}
+
+.streamers::before {
+  content: '';
+  position: absolute;
+  top: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(100%, 1100px);
+  height: 520px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.25;
+  background: radial-gradient(circle, var(--accent-soft) 0%, transparent 70%);
+  filter: blur(90px);
+  transition: opacity 0.5s ease, background 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-active-track="mingchao"] .streamers::before {
+  opacity: 0.45;
+  background: radial-gradient(ellipse at 50% 30%, rgba(0, 210, 190, 0.45) 0%, rgba(0, 180, 216, 0.25) 45%, transparent 75%);
+}
+
+[data-active-track="bengtie"] .streamers::before {
+  opacity: 0.42;
+  background: radial-gradient(ellipse at 50% 30%, rgba(245, 158, 11, 0.45) 0%, rgba(234, 88, 12, 0.25) 45%, transparent 75%);
+}
+
+[data-active-track="juequling"] .streamers::before {
+  opacity: 0.45;
+  background: radial-gradient(ellipse at 50% 30%, rgba(250, 204, 21, 0.50) 0%, rgba(249, 115, 22, 0.25) 45%, transparent 75%);
+}
+
+[data-theme="dark"][data-active-track="mingchao"] .streamers::before {
+  opacity: 0.35;
+  background: radial-gradient(ellipse at 50% 30%, rgba(0, 210, 190, 0.35) 0%, rgba(0, 180, 216, 0.18) 45%, transparent 75%);
+}
+[data-theme="dark"][data-active-track="bengtie"] .streamers::before {
+  opacity: 0.32;
+  background: radial-gradient(ellipse at 50% 30%, rgba(245, 158, 11, 0.35) 0%, rgba(234, 88, 12, 0.18) 45%, transparent 75%);
+}
+[data-theme="dark"][data-active-track="juequling"] .streamers::before {
+  opacity: 0.35;
+  background: radial-gradient(ellipse at 50% 30%, rgba(250, 204, 21, 0.38) 0%, rgba(249, 115, 22, 0.18) 45%, transparent 75%);
+}
+
+/* 主播赛道切换控制台 (Track Filter Bar & Tabs) */
+.streamer-filter-bar {
+  margin-bottom: 24px;
+}
+
 .streamer-filter-tabs {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-bottom: 28px;
+  gap: 12px;
+  margin-bottom: 16px;
   flex-wrap: wrap;
 }
 
 .s-filter-btn {
   font-family: var(--font-mono);
-  font-size: 13px;
+  font-size: 13.5px;
   font-weight: 600;
-  padding: 8px 16px;
+  padding: 9px 18px;
   border-radius: var(--radius-pill);
-  border: 1px solid var(--line);
+  border: 1.5px solid var(--line);
   background: var(--bg-card);
   color: var(--ink-soft);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  transition: all 0.25s ease;
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
 }
 
 .s-filter-btn:hover {
   color: var(--ink);
-  border-color: var(--accent);
-  background: var(--surface-nav);
+  border-color: var(--line-strong);
   transform: translateY(-1px);
 }
 
+/* 各赛道点亮状态高能动效 */
 .s-filter-btn.is-active {
   background: var(--ink);
   color: var(--bg);
   border-color: var(--ink);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
 }
 
-[data-theme="dark"] .s-filter-btn.is-active {
-  background: #FFFFFF;
-  color: #141413;
-  border-color: #FFFFFF;
-  box-shadow: 0 4px 14px rgba(255, 255, 255, 0.18);
+.s-filter-btn[data-filter="mingchao"].is-active {
+  background: rgba(0, 210, 190, 0.14) !important;
+  color: #00796B !important;
+  border-color: #00D2BE !important;
+  box-shadow: 0 4px 20px rgba(0, 210, 190, 0.35) !important;
+}
+[data-theme="dark"] .s-filter-btn[data-filter="mingchao"].is-active {
+  background: rgba(0, 210, 190, 0.22) !important;
+  color: #00F0D8 !important;
+  border-color: #00F0D8 !important;
+  box-shadow: 0 4px 22px rgba(0, 210, 190, 0.45) !important;
+}
+
+.s-filter-btn[data-filter="bengtie"].is-active {
+  background: rgba(245, 158, 11, 0.14) !important;
+  color: #B45309 !important;
+  border-color: #F59E0B !important;
+  box-shadow: 0 4px 20px rgba(245, 158, 11, 0.35) !important;
+}
+[data-theme="dark"] .s-filter-btn[data-filter="bengtie"].is-active {
+  background: rgba(245, 158, 11, 0.22) !important;
+  color: #FBBF24 !important;
+  border-color: #FBBF24 !important;
+  box-shadow: 0 4px 22px rgba(245, 158, 11, 0.45) !important;
+}
+
+.s-filter-btn[data-filter="juequling"].is-active {
+  background: rgba(250, 204, 21, 0.16) !important;
+  color: #854D0E !important;
+  border-color: #EAB308 !important;
+  box-shadow: 0 4px 20px rgba(234, 179, 8, 0.40) !important;
+}
+[data-theme="dark"] .s-filter-btn[data-filter="juequling"].is-active {
+  background: rgba(250, 204, 21, 0.24) !important;
+  color: #FDE047 !important;
+  border-color: #FDE047 !important;
+  box-shadow: 0 4px 22px rgba(250, 204, 21, 0.45) !important;
 }
 
 .sf-dot {
-  width: 7px;
-  height: 7px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
   display: inline-block;
 }
 
-.sf-mc { background: #22D3EE; box-shadow: 0 0 6px #22D3EE; }
-.sf-bt { background: #F59E0B; box-shadow: 0 0 6px #F59E0B; }
-.sf-zzz { background: #FBBF24; box-shadow: 0 0 6px #FBBF24; }
+.sf-mc { background: #00D2BE; box-shadow: 0 0 8px #00D2BE; }
+.sf-bt { background: #F59E0B; box-shadow: 0 0 8px #F59E0B; }
+.sf-zzz { background: #EAB308; box-shadow: 0 0 8px #EAB308; }
+
+/* 赛道当前状态指示条 (Track Active Banner) */
+.track-active-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-card);
+  border: 1px solid var(--line-strong);
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-active-track="mingchao"] .track-active-banner {
+  border-color: #00D2BE;
+  background: rgba(0, 210, 190, 0.08);
+  color: #00796B;
+  box-shadow: 0 2px 14px rgba(0, 210, 190, 0.2);
+}
+[data-theme="dark"][data-active-track="mingchao"] .track-active-banner {
+  color: #00F0D8;
+  background: rgba(0, 210, 190, 0.16);
+}
+
+[data-active-track="bengtie"] .track-active-banner {
+  border-color: #F59E0B;
+  background: rgba(245, 158, 11, 0.08);
+  color: #B45309;
+  box-shadow: 0 2px 14px rgba(245, 158, 11, 0.2);
+}
+[data-theme="dark"][data-active-track="bengtie"] .track-active-banner {
+  color: #FBBF24;
+  background: rgba(245, 158, 11, 0.16);
+}
+
+[data-active-track="juequling"] .track-active-banner {
+  border-color: #EAB308;
+  background: rgba(250, 204, 21, 0.09);
+  color: #854D0E;
+  box-shadow: 0 2px 14px rgba(234, 179, 8, 0.2);
+}
+[data-theme="dark"][data-active-track="juequling"] .track-active-banner {
+  color: #FDE047;
+  background: rgba(250, 204, 21, 0.16);
+}
+
+.tab-indicator-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+  transition: all 0.3s ease;
+}
+
+[data-active-track="mingchao"] .tab-indicator-dot {
+  background: #00D2BE;
+  box-shadow: 0 0 10px #00D2BE;
+}
+[data-active-track="bengtie"] .tab-indicator-dot {
+  background: #F59E0B;
+  box-shadow: 0 0 10px #F59E0B;
+}
+[data-active-track="juequling"] .tab-indicator-dot {
+  background: #EAB308;
+  box-shadow: 0 0 10px #EAB308;
+}
+
+/* 对应赛道主播卡片光效呼应 */
+[data-active-track="mingchao"] .scard {
+  border-color: rgba(0, 210, 190, 0.32);
+  box-shadow: 0 4px 20px rgba(0, 210, 190, 0.08);
+}
+[data-active-track="bengtie"] .scard {
+  border-color: rgba(245, 158, 11, 0.32);
+  box-shadow: 0 4px 20px rgba(245, 158, 11, 0.08);
+}
+[data-active-track="juequling"] .scard {
+  border-color: rgba(234, 179, 8, 0.32);
+  box-shadow: 0 4px 20px rgba(234, 179, 8, 0.08);
+}
 
 .streamer-grid {
   display: grid;
