@@ -1,0 +1,63 @@
+<style>
+  .direction-board { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+  .direction { background:#101a2a; border:1px solid rgba(125,211,252,.2); border-radius:18px; padding:18px; cursor:pointer; transition:.2s ease; }
+  .direction:hover { transform:translateY(-3px); border-color:#67e8f9; }
+  .direction.selected { border-color:#67e8f9; box-shadow:0 0 0 2px rgba(103,232,249,.18); }
+  .phone { min-height:420px; border-radius:14px; background:#070b14; overflow:hidden; border:1px solid rgba(255,255,255,.1); }
+  .phone-top { display:flex; justify-content:space-between; align-items:center; padding:14px 14px 10px; font-size:10px; color:#8fa1bc; }
+  .brand-mark { display:flex; align-items:center; gap:7px; color:#edf6ff; font-weight:700; }
+  .brand-mark i { width:20px; height:20px; border-radius:7px 50% 7px 50%; background:linear-gradient(135deg,#1d4ed8,#67e8f9); display:block; transform:rotate(45deg); }
+  .hero-mini { padding:30px 18px 22px; background:radial-gradient(circle at 50% 0,rgba(34,211,238,.24),transparent 62%); }
+  .hero-mini .kicker { color:#67e8f9; font-size:9px; letter-spacing:.14em; }
+  .hero-mini h4 { font-size:25px; line-height:1.2; margin:10px 0 12px; color:#f2f6fb; }
+  .hero-mini p { color:#9aa6bc; font-size:11px; line-height:1.7; margin:0; }
+  .pill { display:inline-flex; padding:8px 12px; border-radius:99px; background:#67e8f9; color:#07121a; font-weight:700; font-size:10px; margin-top:16px; }
+  .section-mini { padding:16px 14px; }
+  .section-mini h5 { margin:0 0 10px; color:#e8edf7; font-size:13px; }
+  .streamer-row { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
+  .streamer { padding:10px 6px; border:1px solid rgba(125,211,252,.15); border-radius:9px; color:#e8edf7; font-size:10px; text-align:center; }
+  .streamer span { display:block; color:#67e8f9; font-size:8px; margin-top:4px; }
+  .review-mini { margin-top:10px; padding:11px; border-radius:10px; background:linear-gradient(135deg,rgba(34,211,238,.14),rgba(59,130,246,.1)); border:1px solid rgba(103,232,249,.3); }
+  .review-mini b { display:block; color:#67e8f9; font-size:22px; line-height:1; }
+  .review-mini small { color:#c4cfdf; font-size:9px; }
+  .direction h3 { margin:16px 0 7px; font-size:16px; color:#f1f5fb; }
+  .direction p { margin:0; color:#9aa6bc; font-size:12px; line-height:1.65; }
+  @media (max-width: 900px) { .direction-board { grid-template-columns:1fr; } .phone { min-height:0; } }
+</style>
+
+<h2>这次改版更接近哪一种？</h2>
+<p class="subtitle">三种都保留真实主播名单、抖音主页入口和公司 logo，只调整信息优先级。</p>
+
+<div class="direction-board">
+  <div class="direction" data-choice="brand-first" onclick="toggleSelect(this)">
+    <div class="phone">
+      <div class="phone-top"><div class="brand-mark"><i></i>蓝岸互娱</div><span>加入我们 ↗</span></div>
+      <div class="hero-mini"><div class="kicker">LANANHUYU / ACG LIVE</div><h4>让喜欢的内容，被更多人看见。</h4><p>二次元主播招募与成长服务，陪你从开播走到稳定输出。</p><span class="pill">了解入驻流程</span></div>
+      <div class="section-mini"><h5>正在陪伴的主播</h5><div class="streamer-row"><div class="streamer">旧雨<span>主播</span></div><div class="streamer">激激<span>主播</span></div><div class="streamer">达令<span>主播</span></div></div><div class="review-mini"><b>80%</b><small>直播复盘解决主播核心能力</small></div></div>
+    </div>
+    <h3>品牌叙事型（推荐）</h3>
+    <p>先讲清楚蓝岸互娱做什么，再让用户认识主播，适合公司官网和对外分享。</p>
+  </div>
+
+  <div class="direction" data-choice="streamer-first" onclick="toggleSelect(this)">
+    <div class="phone">
+      <div class="phone-top"><div class="brand-mark"><i></i>蓝岸互娱</div><span>入驻</span></div>
+      <div class="hero-mini"><div class="kicker">OUR STREAMERS</div><h4>认识正在发光的主播。</h4><p>名字、赛道、主页入口清晰展示，不放粉丝数和夸张数据。</p><span class="pill">查看主播矩阵</span></div>
+      <div class="section-mini"><h5>主播名单</h5><div class="streamer-row"><div class="streamer">旧雨<span>直播主页 ↗</span></div><div class="streamer">激激<span>直播主页 ↗</span></div><div class="streamer">达令<span>直播主页 ↗</span></div></div><div class="review-mini"><b>80 / 20</b><small>复盘为主，剪辑与商务补齐</small></div></div>
+    </div>
+    <h3>主播展示型</h3>
+    <p>把主播矩阵放到首屏附近，用户最快看到名字并点击主页，招募转化更直接。</p>
+  </div>
+
+  <div class="direction" data-choice="service-first" onclick="toggleSelect(this)">
+    <div class="phone">
+      <div class="phone-top"><div class="brand-mark"><i></i>蓝岸互娱</div><span>抖音二次元</span></div>
+      <div class="hero-mini"><div class="kicker">直播成长服务</div><h4>每场直播，都有下一步。</h4><p>孵化、复盘、流量机制、剪辑助理与赛事广告对接。</p><span class="pill">看我们怎么做</span></div>
+      <div class="section-mini"><h5>核心能力</h5><div class="streamer-row"><div class="streamer">孵化<span>从 0 开始</span></div><div class="streamer">复盘<span>每场改进</span></div><div class="streamer">流量<span>机制拆解</span></div></div><div class="review-mini"><b>旧雨</b><small>主播姓名单独展示，不和公司名混淆</small></div></div>
+    </div>
+    <h3>服务说明型</h3>
+    <p>先把“怎么帮主播提升”讲透，适合给主播或合作方看，内容解释最完整。</p>
+  </div>
+</div>
+
+<p class="subtitle" style="margin-top:22px">推荐先选“品牌叙事型”，再把主播展示和服务说明接在后面，整体更像正式官网。</p>

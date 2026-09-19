@@ -104,6 +104,16 @@
 </header>
 
 <main id="top">
+  <!-- 工会宗旨宣言条 -->
+  <div class="guild-motto-bar wrap reveal">
+    <span class="guild-motto-icon">✦</span>
+    <p class="guild-motto-text">
+      我们的宗旨——<strong>共同进步，不坑主播。</strong>
+      <span class="guild-motto-sub">用真诚陪伴每一位创作者，把每一步走得踏实。</span>
+    </p>
+    <span class="guild-motto-icon">✦</span>
+  </div>
+
   <!-- Hero 区域：Anthropic 标志性文艺大标题与封面式版式 -->
   <section class="hero wrap">
     <div class="hero-copy reveal">
@@ -122,27 +132,6 @@
         <span>认真复盘</span>
         <span class="dot">·</span>
         <span>让每一次开播都有清晰的下一步</span>
-      </div>
-      <div class="hero-stats-band" aria-label="公会核心指标">
-        <div class="h-stat-item">
-          <div class="h-stat-num"><span class="count-up" data-target="9">9</span><span class="h-stat-unit">位+</span></div>
-          <div class="h-stat-lbl">核心矩阵主播</div>
-        </div>
-        <div class="h-stat-sep" aria-hidden="true"></div>
-        <div class="h-stat-item">
-          <div class="h-stat-num"><span class="count-up" data-target="3">3</span><span class="h-stat-unit">大</span></div>
-          <div class="h-stat-lbl">重点深耕二游</div>
-        </div>
-        <div class="h-stat-sep" aria-hidden="true"></div>
-        <div class="h-stat-item">
-          <div class="h-stat-num"><span class="count-up" data-target="80">80</span><span class="h-stat-unit">%</span></div>
-          <div class="h-stat-lbl">逐场复盘重心</div>
-        </div>
-        <div class="h-stat-sep" aria-hidden="true"></div>
-        <div class="h-stat-item">
-          <div class="h-stat-num"><span class="count-up" data-target="100">100</span><span class="h-stat-unit">%</span></div>
-          <div class="h-stat-lbl">官方合规对接</div>
-        </div>
       </div>
     </div>
 
@@ -182,25 +171,6 @@
     <div class="sec-head reveal">
       <p class="eyebrow">01 / OUR STREAMERS</p>
       <h2>正在陪伴的主播</h2>
-      <p class="sec-desc">
-        深耕二次元三大官方赛道，从赛道定位、玩法机制到逐场复盘精细赋能。点击卡片可查阅主播专属档案与官方主页。
-      </p>
-    </div>
-
-    <!-- 赛道互动分类切换 Tab -->
-    <div class="streamer-filter-tabs reveal" id="streamerFilters" role="tablist" aria-label="主播赛道筛选">
-      <button class="s-filter-btn is-active" data-filter="all" type="button" role="tab" aria-selected="true">
-        全部签约 (9)
-      </button>
-      <button class="s-filter-btn" data-filter="mingchao" type="button" role="tab" aria-selected="false">
-        <span class="sf-dot sf-mc"></span>《鸣潮》
-      </button>
-      <button class="s-filter-btn" data-filter="bengtie" type="button" role="tab" aria-selected="false">
-        <span class="sf-dot sf-bt"></span>《崩坏：星穹铁道》
-      </button>
-      <button class="s-filter-btn" data-filter="juequling" type="button" role="tab" aria-selected="false">
-        <span class="sf-dot sf-zzz"></span>《绝区零》
-      </button>
     </div>
 
     <div class="streamer-grid" id="streamerGrid">
@@ -235,15 +205,15 @@
       <!-- 动态渲染三大核心方向卡片 -->
     </div>
 
-    <!-- 蜂巢矩阵游戏池 (灵感源自P1设计图六边形展陈 · 严格仅呈现三大核心方向) -->
+    <!-- 蜂巢矩阵游戏池 (灵感源自P1设计图六边形展陈) -->
     <div class="honeycomb-section reveal">
       <div class="honeycomb-header">
         <div class="honeycomb-badge-label">
           <span class="pulse-dot"></span>
-          <span>CORE TRACKS MATRIX · 核心赛道展陈</span>
+          <span>ECOSYSTEM HONEYCOMB · 赛道蜂巢矩阵</span>
         </div>
-        <h3 class="honeycomb-title">三大核心赛道展陈矩阵</h3>
-        <p class="honeycomb-desc">严格聚焦现阶段三大重点深耕方向：《鸣潮》、《崩坏：星穹铁道》、《绝区零》，深耕二游精细化赋能</p>
+        <h3 class="honeycomb-title">二游生态全景布局</h3>
+        <p class="honeycomb-desc">以鸣潮、崩铁、绝区零为核心基石，辐射主流头部二游与高潜力新游生态</p>
       </div>
 
       <div class="honeycomb-wrapper" id="honeycombWrapper">
@@ -480,19 +450,6 @@
   </div>
   <a class="btn btn-primary btn-sm" href="#join">了解入驻</a>
 </div>
-
-<!-- 主播豪华专属档案模态窗 -->
-<div class="talent-modal-backdrop" id="talentModal" aria-hidden="true" role="dialog" aria-modal="true" tabindex="-1">
-  <div class="talent-modal-card" id="talentModalCard">
-    <button class="talent-modal-close" id="talentModalClose" type="button" aria-label="关闭档案">&times;</button>
-    <div class="talent-modal-body" id="talentModalBody">
-      <!-- 动态注入主播详细档案 -->
-    </div>
-  </div>
-</div>
-
-<!-- 全局轻提示 Toast -->
-<div class="app-toast" id="appToast" role="status" aria-live="polite"></div>
 
 <script src="data/streamers.js"></script>
 <script src="assets/app.js?v=20260919-anthropic-2"></script>
