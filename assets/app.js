@@ -193,16 +193,22 @@
     });
   }
 
-  /* ---------- 主播赛道切换 Tab ---------- */
+  /* ---------- 主播赛道切换 Tab & 专属光环境联动 (Feature 7) ---------- */
   function bindTrackFilters() {
     var tabs = document.querySelectorAll('.s-filter-btn');
     if (!tabs.length) return;
+
+    // 初始化赛道光环境
+    document.documentElement.setAttribute('data-active-track', currentTrack || 'all');
 
     tabs.forEach(function (btn) {
       btn.addEventListener('click', function () {
         var track = btn.getAttribute('data-filter') || 'all';
         if (track === currentTrack) return;
         currentTrack = track;
+
+        // 全局动态联动赛道光环境属性
+        document.documentElement.setAttribute('data-active-track', currentTrack);
 
         tabs.forEach(function (t) {
           var active = t === btn;
@@ -327,6 +333,77 @@
     window.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && modal.classList.contains('is-open')) {
         closeTalentModal();
+      }
+    });
+  }
+
+  /* ---------- 创意 8：连续点击 Logo 触发“欧气金光”抽卡彩蛋 (Feature 8) ---------- */
+  function triggerGachaEasterEgg() {
+    var modal = $('#gachaModal');
+    var seedEl = $('#gachaSeedCode');
+    if (!modal) return;
+
+    if (seedEl) {
+      var randomCode = 'SSR-' + Math.floor(1000 + Math.random() * 9000) + '-LUCK';
+      seedEl.textContent = randomCode;
+    }
+
+    modal.classList.add('is-active');
+    document.body.style.overflow = 'hidden';
+    showToast('✦ 触发隐藏彩蛋：恭喜获得 SSR 蓝桉欧气见证勋章！');
+  }
+
+  function closeGachaEasterEgg() {
+    var modal = $('#gachaModal');
+    if (!modal) return;
+    modal.classList.remove('is-active');
+    document.body.style.overflow = '';
+  }
+
+  function bindLogoEasterEgg() {
+    var logoTriggers = document.querySelectorAll('.nav-brand, .brand-monograph, .brand-crest');
+    var clickCount = 0;
+    var clickTimer = null;
+
+    logoTriggers.forEach(function (trigger) {
+      trigger.style.cursor = 'pointer';
+      trigger.setAttribute('title', '连续点击探索隐藏彩蛋');
+      trigger.addEventListener('click', function () {
+        clickCount++;
+        clearTimeout(clickTimer);
+        clickTimer = setTimeout(function () {
+          clickCount = 0;
+        }, 1200);
+
+        if (clickCount >= 3) {
+          clickCount = 0;
+          clearTimeout(clickTimer);
+          triggerGachaEasterEgg();
+        }
+      });
+    });
+
+    var modal = $('#gachaModal');
+    var closeBtn = $('#gachaModalClose');
+    var claimBtn = $('#gachaClaimBtn');
+
+    if (closeBtn) closeBtn.addEventListener('click', closeGachaEasterEgg);
+    if (claimBtn) {
+      claimBtn.addEventListener('click', function () {
+        closeGachaEasterEgg();
+        showToast('✦ 欧气已注入！祝每一次十连都出金，开播一路向阳！');
+      });
+    }
+
+    if (modal) {
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) closeGachaEasterEgg();
+      });
+    }
+
+    window.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && modal && modal.classList.contains('is-active')) {
+        closeGachaEasterEgg();
       }
     });
   }
@@ -666,5 +743,6 @@
     bindSticky();
     bindReveal();
     bindNavLinks();
+    bindLogoEasterEgg();
   });
 })();

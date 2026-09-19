@@ -22,7 +22,7 @@
   })();
 </script>
 
-<link rel="stylesheet" href="assets/styles.css?v=20260919-anthropic-5">
+<link rel="stylesheet" href="assets/styles.css?v=20260919-easter-1">
 </head>
 <body>
 
@@ -451,7 +451,45 @@
   <a class="btn btn-primary btn-sm" href="#join">了解入驻</a>
 </div>
 
+<!-- 主播专属档案模态窗 -->
+<div class="talent-modal-backdrop" id="talentModal" aria-hidden="true" role="dialog" aria-modal="true" tabindex="-1">
+  <div class="talent-modal-card" id="talentModalCard">
+    <button class="talent-modal-close" id="talentModalClose" type="button" aria-label="关闭档案">&times;</button>
+    <div class="talent-modal-body" id="talentModalBody">
+      <!-- 动态注入主播详细档案 -->
+    </div>
+  </div>
+</div>
+
+<!-- 欧气金光限定彩蛋模态窗 (Feature 8) -->
+<div class="gacha-modal-backdrop" id="gachaModal" aria-hidden="true" role="dialog" aria-modal="true" tabindex="-1">
+  <div class="gacha-flash-burst" aria-hidden="true"></div>
+  <div class="gacha-shockwave" aria-hidden="true"></div>
+  <div class="gacha-modal-card" id="gachaModalCard">
+    <button class="gacha-modal-close" id="gachaModalClose" type="button" aria-label="关闭彩蛋">&times;</button>
+    <div class="gacha-card-inner">
+      <div class="gacha-rays" aria-hidden="true"></div>
+      <div class="gacha-crest-box">
+        <img class="gacha-symbol" src="assets/lananhuyu-mark.jpg" alt="蓝桉互娱印记">
+        <span class="gacha-ring-spin" aria-hidden="true"></span>
+      </div>
+      <div class="gacha-badge-pill">✦ SSR 欧气拉满 · 二游共鸣 ✦</div>
+      <h3 class="gacha-title">蓝桉互娱 · 2026 见证者</h3>
+      <p class="gacha-motto">“共同进步，从不坑骗主播。”</p>
+      <p class="gacha-desc">恭喜触发隐藏二游彩蛋！愿你的每一次十连都闪现金色传说，每一次开播都有清晰的下一步。</p>
+      <div class="gacha-seed-box">
+        <span class="seed-label">欧气序列号：</span>
+        <span class="seed-code" id="gachaSeedCode">LANAN-SSR-2026</span>
+      </div>
+      <button class="btn btn-primary btn-gacha-claim" id="gachaClaimBtn" type="button">收下欧气 (ESC关闭)</button>
+    </div>
+  </div>
+</div>
+
+<!-- 全局轻提示 Toast -->
+<div class="app-toast" id="appToast" role="status" aria-live="polite"></div>
+
 <script src="data/streamers.js"></script>
-<script src="assets/app.js?v=20260919-anthropic-4"></script>
+<script src="assets/app.js?v=20260919-easter-1"></script>
 </body>
 </html>
