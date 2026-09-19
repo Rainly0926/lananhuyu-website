@@ -76,7 +76,7 @@
       : list;
 
     if (!filtered.length) {
-      grid.innerHTML = '<div class="streamers-empty"><p>该赛道暂无展示主播，更多优秀创作者正在孵化接入中。</p></div>';
+      grid.innerHTML = '<div class="streamers-empty"><p>该赛道暂无展示主播，更多优秀二游主播正在孵化接入中。</p></div>';
       return;
     }
 
@@ -200,7 +200,7 @@
     if (!tabs.length) return;
 
     var trackLabels = {
-      all: '当前展示：全部签约主播矩阵（9位在约二游创作者）',
+      all: '当前展示：全部签约主播矩阵（9位在约二游主播）',
       mingchao: '✦ 当前赛道：库洛游戏《鸣潮》专区 · 6位在约高能主播 ✦',
       bengtie: '✦ 当前赛道：米哈游《崩坏：星穹铁道》专区 · 2位在约高能主播 ✦',
       juequling: '✦ 当前赛道：米哈游《绝区零》专区 · 1位在约高能主播 ✦'
