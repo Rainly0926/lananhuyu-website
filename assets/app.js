@@ -125,7 +125,6 @@
           '<div class="scard-headline">' +
             '<div class="sname-block">' +
               '<h3>' + esc(s.name) + '</h3>' +
-              (s.styleTag ? '<span class="s-style-tag">' + esc(s.styleTag) + '</span>' : '') +
             '</div>' +
             (s.fans ? '<span class="s-fans-pill"><span class="fans-fire">🔥</span>粉丝 ' + esc(s.fans.replace(/^粉丝\s*/, '')) + '</span>' : '') +
           '</div>' +
@@ -276,15 +275,14 @@
             (streamer.fans ? '<span class="s-fans-pill"><span class="fans-fire">🔥</span>粉丝 ' + esc(streamer.fans.replace(/^粉丝\s*/, '')) + '</span>' : '') +
           '</div>' +
           '<div class="modal-badges-row">' +
-            '<span class="m-badge-game">✦ ' + esc(streamer.gameName || '二游') + '方向</span>' +
-            (streamer.styleTag ? '<span class="m-badge-style">' + esc(streamer.styleTag) + '</span>' : '') +
+            '<span class="m-badge-game">✦ 《' + esc(streamer.gameName || '二游') + '》赛道签约主播</span>' +
           '</div>' +
           '<p class="modal-corp-tag">✔ 陕西省蓝桉互娱文化传媒有限公司 · 独家签约主播</p>' +
         '</div>' +
       '</div>' +
       '<div class="modal-bio-card">' +
-        '<h4>主播定位与内容特色</h4>' +
-        '<p>' + esc(streamer.bio || '蓝桉互娱重点深耕二游赛道主播，秉持高留存陪伴与逐场复盘成长路线。') + '</p>' +
+        '<h4>公会专属赋能与运营支持</h4>' +
+        '<p>蓝桉互娱在约二游主播，享受公会专职运营团队提供的逐场跟播辅导、直播留存数据复盘、短视频宣发切片协同与官方商业资源对接支持。</p>' +
       '</div>' +
       '<div class="modal-footer-actions">' +
         actionBtn +

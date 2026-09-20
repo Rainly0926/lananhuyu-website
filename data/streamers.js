@@ -20,9 +20,7 @@ window.STREAMERS = [
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAA9znWandRWvOfNJl03sycyqJ7wn86lrwORvob7eFxOeg0sN_lOxoccU3Nj4W8RCxl?from_tab_name=main',
     hue: 205,
     gameTrack: 'mingchao',
-    gameName: '鸣潮',
-    styleTag: '高难攻坚 · 声骸精炼',
-    bio: '深耕《鸣潮》高机动动作玩法与Boss竞速攻坚，声骸搭配与操作技巧解说风格鲜明，直播留存黏度极高。'
+    gameName: '鸣潮'
   },
   {
     name: '达令',
@@ -32,9 +30,7 @@ window.STREAMERS = [
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAASCuKFvRProSJyUVIoFELYBNIrxZLGamWCa_zjn-xeWBfwWsWVCyxeI8_FNfeh7FU?from_tab_name=main',
     hue: 196,
     gameTrack: 'mingchao',
-    gameName: '鸣潮',
-    styleTag: '大世界探索 · 剧情浸润',
-    bio: '聚焦《鸣潮》索拉利斯大世界深度探索与主线剧情沉浸，嗓音清亮治愈，陪伴感与弹幕氛围出色。'
+    gameName: '鸣潮'
   },
   {
     name: '晔冬',
@@ -44,9 +40,7 @@ window.STREAMERS = [
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAAB52MqCSJTNJOKwoRdW2oQ7jHJCW_M7MFnrNW4F5RGbfKXSo-gP3k4lQdGaPQ_USb?from_tab_name=main&vid=7683841790545235226',
     hue: 190,
     gameTrack: 'mingchao',
-    gameName: '鸣潮',
-    styleTag: '极速连携 · 战斗身法',
-    bio: '专注《鸣潮》高燃角色连携与动作身法，节奏把控稳健，擅长高频粉丝互动与直播氛围带动。'
+    gameName: '鸣潮'
   },
   {
     name: '澈澈',
@@ -56,9 +50,7 @@ window.STREAMERS = [
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAA6b4gLvicaVr90PJeUkwuR_7WLMPyBJJz0th-Z7tHVV4QuLS_KHrXp1_ZQuxkV5a4?from_tab_name=main',
     hue: 198,
     gameTrack: 'mingchao',
-    gameName: '鸣潮',
-    styleTag: '全息速通 · 极限走位',
-    bio: '以极佳操作走位与全息挑战速通见长，直播风格爽快利落，深得动作二游硬核核心玩家认可。'
+    gameName: '鸣潮'
   },
   {
     name: '西巴老马',
@@ -68,9 +60,7 @@ window.STREAMERS = [
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAAjc9iBYbAywtEYXWkivWagx9XQx8Th_UOFl43SteOXdM?from_tab_name=main',
     hue: 208,
     gameTrack: 'mingchao',
-    gameName: '鸣潮',
-    styleTag: '深塔挑战 · 幽默解说',
-    bio: '专攻《鸣潮》逆境深塔挑战与趣味梗文化，互动妙语连珠，直播间弹幕密度长期名列前茅。'
+    gameName: '鸣潮'
   },
   {
     name: '小土豆',
@@ -80,9 +70,7 @@ window.STREAMERS = [
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAAJNJoJ9b9yCg2IcsGTdi7m_kEMmiJYGi37GuBNP4MuQ6DVEkADre_5C4hF6PYR-Nv?from_tab_name=main',
     hue: 192,
     gameTrack: 'mingchao',
-    gameName: '鸣潮',
-    styleTag: '共鸣养成 · 萌新辅导',
-    bio: '主打《鸣潮》新角色抽取规划、声骸培养与大世界跑图答疑，亲和力极强，是公认的萌新友好型陪伴主播。'
+    gameName: '鸣潮'
   },
   {
     name: '狼颜知己',
@@ -92,9 +80,7 @@ window.STREAMERS = [
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAA9klNarDqgqhk0B-j-MgQBLmhG8YUXlocZBdaDfAKxF8?from_tab_name=main',
     hue: 45,
     gameTrack: 'juequling',
-    gameName: '绝区零',
-    styleTag: '都市街区 · 零号空洞',
-    bio: '深耕《绝区零》新艾利都街区探索与零号空洞攻坚，声线沉稳治愈，陪伴感与长线留存表现优异。'
+    gameName: '绝区零'
   },
   {
     name: '淡蓝君',
@@ -104,9 +90,7 @@ window.STREAMERS = [
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAAuybatW8zT5YidurxFJBVsXZ8yNSEHNquKBh1gXhI_xw?from_tab_name=main',
     hue: 35,
     gameTrack: 'bengtie',
-    gameName: '崩坏：星穹铁道',
-    styleTag: '混沌回忆 · 平民配队',
-    bio: '擅长混沌回忆 12 层低金满星攻略复盘，专注平民遗器搭配与轴向控制，实用攻略干货受到万千观众追捧。'
+    gameName: '崩坏：星穹铁道'
   },
   {
     name: '所有美好的故事',
@@ -116,9 +100,7 @@ window.STREAMERS = [
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAATiMc1e27EPmMPI1Ka6iL7dzwOBfJsmjl2OVAe1uZXf4Ni3GhAHofA3EXAjfIRwtn?from_tab_name=main',
     hue: 28,
     gameTrack: 'bengtie',
-    gameName: '崩坏：星穹铁道',
-    styleTag: '星轨漫游 · 剧情漫谈',
-    bio: '沉浸《崩坏：星穹铁道》宏大银河叙事与角色世界观，擅长营造治愈惬意的开播环境，粉丝互动率与灯牌留存度稳居前列。'
+    gameName: '崩坏：星穹铁道'
   },
 ];
 
