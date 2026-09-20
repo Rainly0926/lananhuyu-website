@@ -22,7 +22,18 @@
   })();
 </script>
 
-<link rel="stylesheet" href="assets/styles.css?v=20260919-eryou-1">
+<!-- 主播头像极速预加载 (避免弱网环境下图片加载闪烁或空白) -->
+<link rel="preload" as="image" href="assets/avatars/01.png">
+<link rel="preload" as="image" href="assets/avatars/02.png">
+<link rel="preload" as="image" href="assets/avatars/03.png">
+<link rel="preload" as="image" href="assets/avatars/04.png">
+<link rel="preload" as="image" href="assets/avatars/05.png">
+<link rel="preload" as="image" href="assets/avatars/06.png">
+<link rel="preload" as="image" href="assets/avatars/07.png">
+<link rel="preload" as="image" href="assets/avatars/08.png">
+<link rel="preload" as="image" href="assets/avatars/09.png">
+
+<link rel="stylesheet" href="assets/styles.css?v=20260920-ui-fix1">
 </head>
 <body>
 
@@ -513,7 +524,7 @@
 <div class="app-toast" id="appToast" role="status" aria-live="polite"></div>
 
 <script src="data/streamers.js"></script>
-<script src="assets/app.js?v=20260919-eryou-1"></script>
+<script src="assets/app.js?v=20260920-ui-fix1"></script>
 </body>
 </html>
 

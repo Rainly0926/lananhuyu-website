@@ -88,7 +88,7 @@
       var hue = Number(s.hue) || 210;
       var hasUrl = /^https:\/\/www\.douyin\.com\/user\/[A-Za-z0-9_-]+(?:\?[^\s#]*)?$/.test(s.douyinUrl || '');
       var avatar = s.avatar
-        ? '<img class="savatar-image" src="' + esc(s.avatar) + '" alt="' + esc(s.name) + '">'
+        ? '<img class="savatar-image" src="' + esc(s.avatar) + '" alt="' + esc(s.name) + '" loading="eager" decoding="async" onerror="this.onerror=null;this.style.display=\'none\';this.parentElement.setAttribute(\'data-fallback\',\'' + esc(s.name.charAt(0)) + '\');">'
         : esc(String(s.name || '?').charAt(0));
       var avatarClass = s.avatar ? 'savatar has-image' : 'savatar';
 
@@ -130,10 +130,13 @@
             (s.fans ? '<span class="s-fans-pill"><span class="fans-fire">🔥</span>粉丝 ' + esc(s.fans.replace(/^粉丝\s*/, '')) + '</span>' : '') +
           '</div>' +
           '<p class="sdesc">蓝桉互娱旗下主播</p>' +
-          '<div class="scard-meta-bar">' +
-            '<button class="btn-dossier-link" type="button" data-open-idx="' + originalIndex + '">查阅艺人档案 ✦</button>' +
+          '<div class="scard-actions">' +
+            '<button class="btn btn-dossier" type="button" data-open-idx="' + originalIndex + '">' +
+              '<span>查阅主播档案</span>' +
+              '<span class="btn-dossier-icon" aria-hidden="true">✦</span>' +
+            '</button>' +
+            action +
           '</div>' +
-          action +
         '</article>';
     }).join('');
 
@@ -182,7 +185,7 @@
     });
 
     // 档案按钮独立绑定
-    document.querySelectorAll('.btn-dossier-link').forEach(function (btn) {
+    document.querySelectorAll('.btn-dossier, .btn-dossier-link').forEach(function (btn) {
       btn.addEventListener('click', function (e) {
         e.stopPropagation();
         var idx = Number(btn.getAttribute('data-open-idx'));
@@ -246,7 +249,7 @@
     var hue = Number(streamer.hue) || 210;
     var hasUrl = /^https:\/\/www\.douyin\.com\/user\/[A-Za-z0-9_-]+(?:\?[^\s#]*)?$/.test(streamer.douyinUrl || '');
     var avatar = streamer.avatar
-      ? '<img class="modal-avatar-img" src="' + esc(streamer.avatar) + '" alt="' + esc(streamer.name) + '">'
+      ? '<img class="modal-avatar-img" src="' + esc(streamer.avatar) + '" alt="' + esc(streamer.name) + '" loading="eager" decoding="async" onerror="this.onerror=null;this.style.display=\'none\';this.parentElement.setAttribute(\'data-fallback\',\'' + esc(streamer.name.charAt(0)) + '\');">'
       : esc(String(streamer.name || '?').charAt(0));
 
     var actionBtn = hasUrl
@@ -282,23 +285,6 @@
       '<div class="modal-bio-card">' +
         '<h4>主播定位与内容特色</h4>' +
         '<p>' + esc(streamer.bio || '蓝桉互娱重点深耕二游赛道主播，秉持高留存陪伴与逐场复盘成长路线。') + '</p>' +
-      '</div>' +
-      '<div class="modal-highlights-grid">' +
-        '<div class="m-hl-item">' +
-          '<span class="m-hl-icon">🎯</span>' +
-          '<strong>赛道定位</strong>' +
-          '<p>差异化二游人设打造</p>' +
-        '</div>' +
-        '<div class="m-hl-item">' +
-          '<span class="m-hl-icon">📊</span>' +
-          '<strong>逐场复盘</strong>' +
-          '<p>80%精力跟播与留存拆解</p>' +
-        '</div>' +
-        '<div class="m-hl-item">' +
-          '<span class="m-hl-icon">🎬</span>' +
-          '<strong>切片协同</strong>' +
-          '<p>专职剪辑助理宣发引流</p>' +
-        '</div>' +
       '</div>' +
       '<div class="modal-footer-actions">' +
         actionBtn +

@@ -1479,6 +1479,76 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   flex-shrink: 0;
 }
 
+.scard-actions {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  padding-top: 10px;
+}
+
+.scard-actions .btn {
+  margin-top: 0;
+}
+
+.btn-dossier {
+  width: 100%;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+  background: rgba(217, 119, 87, 0.08);
+  border: 1.5px solid rgba(217, 119, 87, 0.38);
+  border-radius: var(--radius-full);
+  padding: 8px 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.22s var(--ease-spring);
+  box-shadow: 0 1px 3px rgba(217, 119, 87, 0.06);
+}
+
+.btn-dossier:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+  transform: translateY(-1.5px);
+  box-shadow: 0 4px 14px rgba(217, 119, 87, 0.25);
+}
+
+.btn-dossier:active {
+  transform: translateY(0);
+}
+
+.btn-dossier-icon {
+  font-size: 11px;
+  opacity: 0.9;
+  transition: transform 0.25s ease;
+}
+
+.btn-dossier:hover .btn-dossier-icon {
+  transform: rotate(45deg) scale(1.15);
+}
+
+[data-theme="dark"] .btn-dossier {
+  background: rgba(235, 134, 102, 0.12);
+  border-color: rgba(235, 134, 102, 0.45);
+  color: #F6A88E;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+[data-theme="dark"] .btn-dossier:hover {
+  background: #EB8666;
+  border-color: #EB8666;
+  color: #141413;
+  box-shadow: 0 4px 18px rgba(235, 134, 102, 0.35);
+}
+
 .scard-meta-bar {
   margin-top: auto;
   margin-bottom: 12px;
@@ -1505,6 +1575,21 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 .btn-dossier-link:hover {
   color: var(--ink);
   transform: translateX(2px);
+}
+
+.savatar[data-fallback]::after,
+.modal-avatar-inner[data-fallback]::after {
+  content: attr(data-fallback);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--bg-surface);
 }
 
 .streamers-empty {
