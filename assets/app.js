@@ -532,22 +532,38 @@
     document.querySelectorAll('.hex-item[data-game-id]').forEach(function (hex) {
       hex.addEventListener('click', function () {
         var gameId = hex.getAttribute('data-game-id');
-        var targetTab = $('[data-filter="' + gameId + '"]');
-        if (targetTab) {
-          targetTab.click();
-          var streamersSec = $('#streamers');
-          if (streamersSec) {
-            var nav = $('.nav');
-            var navH = nav ? nav.offsetHeight : 80;
-            var top = streamersSec.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop) - navH - 10;
-            window.scrollTo({
-              top: top,
-              behavior: prefersReducedMotion() ? 'auto' : 'smooth'
-            });
-          }
+        var targetCard = document.querySelector('.track-card[data-track-id="' + gameId + '"]');
+        if (targetCard) {
+          var nav = $('.nav');
+          var navH = nav ? nav.offsetHeight : 70;
+          var top = targetCard.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop) - navH - 12;
+          window.scrollTo({
+            top: top,
+            behavior: prefersReducedMotion() ? 'auto' : 'smooth'
+          });
+          targetCard.classList.add('is-highlighted');
+          setTimeout(function () {
+            targetCard.classList.remove('is-highlighted');
+          }, 1400);
         }
       });
     });
+
+    var centerHex = document.querySelector('.hex-center-item');
+    if (centerHex) {
+      centerHex.addEventListener('click', function () {
+        var grid = $('#coreTracksGrid');
+        if (grid) {
+          var nav = $('.nav');
+          var navH = nav ? nav.offsetHeight : 70;
+          var top = grid.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop) - navH - 12;
+          window.scrollTo({
+            top: top,
+            behavior: prefersReducedMotion() ? 'auto' : 'smooth'
+          });
+        }
+      });
+    }
   }
 
   /* ---------- 页脚信息 ---------- */

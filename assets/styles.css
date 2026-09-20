@@ -1688,6 +1688,12 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   border-color: var(--accent-border);
 }
 
+.track-card.is-highlighted {
+  border-color: var(--track-accent, var(--accent)) !important;
+  box-shadow: 0 0 0 3px rgba(217, 119, 87, 0.35), 0 16px 36px rgba(0, 0, 0, 0.16) !important;
+  transform: translateY(-4px);
+}
+
 .track-card-top {
   display: flex;
   justify-content: space-between;
@@ -1840,6 +1846,7 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   -webkit-backdrop-filter: blur(14px);
   position: relative;
   overflow: hidden;
+  margin-bottom: 36px;
 }
 
 .honeycomb-section::before {

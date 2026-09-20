@@ -33,7 +33,7 @@
 <link rel="preload" as="image" href="assets/avatars/08.png">
 <link rel="preload" as="image" href="assets/avatars/09.png">
 
-<link rel="stylesheet" href="assets/styles.css?v=20260920-ui-fix2">
+<link rel="stylesheet" href="assets/styles.css?v=20260920-ui-fix3">
 </head>
 <body>
 
@@ -96,8 +96,8 @@
     </a>
 
     <nav class="nav-links" aria-label="页面导航">
-      <a href="#streamers">主播矩阵</a>
       <a href="#tracks">游戏孵化方向</a>
+      <a href="#streamers">正在陪伴的主播</a>
       <a href="#abilities">核心能力</a>
       <a href="#review">80/20复盘</a>
       <a href="#join">入驻流程</a>
@@ -187,12 +187,7 @@
       </p>
     </div>
 
-    <!-- 顶层三大重点深耕赛道卡片 (鸣潮、崩铁、绝区零) -->
-    <div class="core-tracks-grid" id="coreTracksGrid">
-      <!-- 动态渲染三大核心方向卡片 -->
-    </div>
-
-    <!-- 蜂巢矩阵游戏池 (灵感源自P1设计图六边形展陈) -->
+    <!-- 1. 蜂巢矩阵生态总览 (① 先放二游生态蜂巢全景) -->
     <div class="honeycomb-section reveal">
       <div class="honeycomb-header">
         <div class="honeycomb-badge-label">
@@ -206,6 +201,11 @@
       <div class="honeycomb-wrapper" id="honeycombWrapper">
         <!-- 动态渲染蜂巢六边形矩阵 -->
       </div>
+    </div>
+
+    <!-- 2. 三大重点深耕赛道卡片 (② 详解核心方向：鸣潮、崩铁、绝区零) -->
+    <div class="core-tracks-grid" id="coreTracksGrid">
+      <!-- 动态渲染三大核心方向卡片 -->
     </div>
   </section>
 
@@ -524,7 +524,7 @@
 <div class="app-toast" id="appToast" role="status" aria-live="polite"></div>
 
 <script src="data/streamers.js"></script>
-<script src="assets/app.js?v=20260920-ui-fix2"></script>
+<script src="assets/app.js?v=20260920-ui-fix3"></script>
 </body>
 </html>
 
