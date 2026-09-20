@@ -280,10 +280,6 @@
           '<p class="modal-corp-tag">✔ 陕西省蓝桉互娱文化传媒有限公司 · 独家签约主播</p>' +
         '</div>' +
       '</div>' +
-      '<div class="modal-bio-card">' +
-        '<h4>公会专属赋能与运营支持</h4>' +
-        '<p>蓝桉互娱在约二游主播，享受公会专职运营团队提供的逐场跟播辅导、直播留存数据复盘、短视频宣发切片协同与官方商业资源对接支持。</p>' +
-      '</div>' +
       '<div class="modal-footer-actions">' +
         actionBtn +
         copyBtn +
