@@ -289,6 +289,7 @@
       '<div class="modal-footer-actions">' +
         actionBtn +
         copyBtn +
+        '<button class="btn btn-ghost btn-modal-close-foot" type="button">关闭档案</button>' +
       '</div>';
 
     modal.setAttribute('aria-hidden', 'false');
@@ -308,6 +309,11 @@
           }
         });
       });
+    }
+
+    var footCloseBtn = body.querySelector('.btn-modal-close-foot');
+    if (footCloseBtn) {
+      footCloseBtn.addEventListener('click', closeTalentModal);
     }
   }
 
@@ -449,7 +455,7 @@
             '</div>' +
             '<div class="track-action-strip">' +
               '<button class="btn-track-jump" type="button" data-filter-jump="' + esc(t.id) + '">' +
-                '查看《' + esc(t.title) + '》旗下主播 ✦' +
+                '查看《' + esc(t.title) + '》旗下主播 ↓' +
               '</button>' +
             '</div>' +
           '</article>';
