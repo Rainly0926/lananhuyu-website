@@ -212,6 +212,13 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   opacity: 0.78;
 }
 
+[data-active-track="yihuan"] .bg-paper-glow {
+  background: radial-gradient(55% 42% at 50% 0%, rgba(168, 85, 247, 0.42), transparent 72%),
+              radial-gradient(40% 36% at 85% 25%, rgba(56, 189, 248, 0.34), transparent 68%),
+              radial-gradient(35% 30% at 15% 40%, rgba(232, 121, 249, 0.24), transparent 65%);
+  opacity: 0.76;
+}
+
 /* 暗夜模式下的赛道光效调优 */
 [data-theme="dark"][data-active-track="mingchao"] .bg-paper-glow {
   opacity: 0.55;
@@ -227,6 +234,11 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   opacity: 0.56;
   background: radial-gradient(55% 42% at 50% 0%, rgba(250, 204, 21, 0.30), transparent 72%),
               radial-gradient(40% 36% at 85% 25%, rgba(249, 115, 22, 0.22), transparent 68%);
+}
+[data-theme="dark"][data-active-track="yihuan"] .bg-paper-glow {
+  opacity: 0.55;
+  background: radial-gradient(55% 42% at 50% 0%, rgba(168, 85, 247, 0.30), transparent 72%),
+              radial-gradient(40% 36% at 85% 25%, rgba(56, 189, 248, 0.22), transparent 68%);
 }
 
 .bg-aurora {
@@ -847,6 +859,11 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   background: radial-gradient(ellipse at 50% 30%, rgba(250, 204, 21, 0.50) 0%, rgba(249, 115, 22, 0.25) 45%, transparent 75%);
 }
 
+[data-active-track="yihuan"] .streamers::before {
+  opacity: 0.45;
+  background: radial-gradient(ellipse at 50% 30%, rgba(168, 85, 247, 0.48) 0%, rgba(56, 189, 248, 0.25) 45%, transparent 75%);
+}
+
 [data-theme="dark"][data-active-track="mingchao"] .streamers::before {
   opacity: 0.35;
   background: radial-gradient(ellipse at 50% 30%, rgba(0, 210, 190, 0.35) 0%, rgba(0, 180, 216, 0.18) 45%, transparent 75%);
@@ -858,6 +875,10 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 [data-theme="dark"][data-active-track="juequling"] .streamers::before {
   opacity: 0.35;
   background: radial-gradient(ellipse at 50% 30%, rgba(250, 204, 21, 0.38) 0%, rgba(249, 115, 22, 0.18) 45%, transparent 75%);
+}
+[data-theme="dark"][data-active-track="yihuan"] .streamers::before {
+  opacity: 0.35;
+  background: radial-gradient(ellipse at 50% 30%, rgba(168, 85, 247, 0.38) 0%, rgba(56, 189, 248, 0.18) 45%, transparent 75%);
 }
 
 /* 主播赛道切换控制台 (Track Filter Bar & Tabs) */
@@ -943,6 +964,19 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   box-shadow: 0 4px 22px rgba(250, 204, 21, 0.45) !important;
 }
 
+.s-filter-btn[data-filter="yihuan"].is-active {
+  background: rgba(168, 85, 247, 0.15) !important;
+  color: #7E22CE !important;
+  border-color: #A855F7 !important;
+  box-shadow: 0 4px 20px rgba(168, 85, 247, 0.38) !important;
+}
+[data-theme="dark"] .s-filter-btn[data-filter="yihuan"].is-active {
+  background: rgba(168, 85, 247, 0.24) !important;
+  color: #E9D5FF !important;
+  border-color: #C084FC !important;
+  box-shadow: 0 4px 22px rgba(168, 85, 247, 0.45) !important;
+}
+
 .sf-dot {
   width: 8px;
   height: 8px;
@@ -953,6 +987,7 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 .sf-mc { background: #00D2BE; box-shadow: 0 0 8px #00D2BE; }
 .sf-bt { background: #F59E0B; box-shadow: 0 0 8px #F59E0B; }
 .sf-zzz { background: #EAB308; box-shadow: 0 0 8px #EAB308; }
+.sf-yh { background: #A855F7; box-shadow: 0 0 8px #A855F7; }
 
 /* 赛道当前状态指示条 (Track Active Banner) */
 .track-active-banner {
@@ -1002,6 +1037,17 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   background: rgba(250, 204, 21, 0.16);
 }
 
+[data-active-track="yihuan"] .track-active-banner {
+  border-color: #A855F7;
+  background: rgba(168, 85, 247, 0.09);
+  color: #7E22CE;
+  box-shadow: 0 2px 14px rgba(168, 85, 247, 0.2);
+}
+[data-theme="dark"][data-active-track="yihuan"] .track-active-banner {
+  color: #E9D5FF;
+  background: rgba(168, 85, 247, 0.16);
+}
+
 .tab-indicator-dot {
   width: 8px;
   height: 8px;
@@ -1023,6 +1069,10 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   background: #EAB308;
   box-shadow: 0 0 10px #EAB308;
 }
+[data-active-track="yihuan"] .tab-indicator-dot {
+  background: #A855F7;
+  box-shadow: 0 0 10px #A855F7;
+}
 
 /* 对应赛道主播卡片光效呼应 */
 [data-active-track="mingchao"] .scard {
@@ -1036,6 +1086,10 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 [data-active-track="juequling"] .scard {
   border-color: rgba(234, 179, 8, 0.32);
   box-shadow: 0 4px 20px rgba(234, 179, 8, 0.08);
+}
+[data-active-track="yihuan"] .scard {
+  border-color: rgba(168, 85, 247, 0.32);
+  box-shadow: 0 4px 20px rgba(168, 85, 247, 0.08);
 }
 
 .streamer-grid {

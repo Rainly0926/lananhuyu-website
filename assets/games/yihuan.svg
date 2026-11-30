@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="yh-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="yh-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E879F9"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="80" cy="80" r="76" fill="url(#yh-bg)" stroke="url(#yh-ring)" stroke-width="2.2" stroke-opacity="0.9"/>
+  <circle cx="80" cy="80" r="70" fill="none" stroke="#6366F1" stroke-dasharray="3 3" stroke-width="1" stroke-opacity="0.6"/>
+
+  <!-- 超自然都市异象环 (Neverness to Everness Anomaly Ring) -->
+  <g transform="translate(80, 54)">
+    <ellipse cx="0" cy="0" rx="26" ry="12" transform="rotate(-24)" fill="none" stroke="url(#yh-ring)" stroke-width="2.6"/>
+    <ellipse cx="0" cy="0" rx="22" ry="9" transform="rotate(28)" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.85"/>
+    <circle cx="0" cy="0" r="5" fill="#F0ABFC"/>
+    <path d="M0 -20 L2.5 -14 L0 -8 L-2.5 -14 Z" fill="#E879F9"/>
+    <path d="M0 20 L2.5 14 L0 8 L-2.5 14 Z" fill="#38BDF8"/>
+  </g>
+
+  <text x="80" y="115" text-anchor="middle" fill="#FFFFFF" font-family="'Noto Serif SC', 'Songti SC', serif" font-weight="700" font-size="21" letter-spacing="6">异 环</text>
+  <text x="80" y="133" text-anchor="middle" fill="#D8B4FE" font-family="'JetBrains Mono', monospace" font-weight="600" font-size="7" letter-spacing="1.2">NEVERNESS TO EVERNESS</text>
+</svg>

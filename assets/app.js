@@ -202,10 +202,11 @@
     if (!tabs.length) return;
 
     var trackLabels = {
-      all: '当前展示：全部签约主播矩阵（9位在约二游主播）',
+      all: '当前展示：全部签约主播矩阵（11位在约二游主播）',
       mingchao: '✦ 当前赛道：库洛游戏《鸣潮》专区 · 6位在约高能主播 ✦',
       bengtie: '✦ 当前赛道：米哈游《崩坏：星穹铁道》专区 · 2位在约高能主播 ✦',
-      juequling: '✦ 当前赛道：米哈游《绝区零》专区 · 1位在约高能主播 ✦'
+      juequling: '✦ 当前赛道：米哈游《绝区零》专区 · 2位在约高能主播 ✦',
+      yihuan: '✦ 当前赛道：完美世界《异环》专区 · 1位在约高能主播 ✦'
     };
 
     // 初始化赛道光环境
@@ -491,8 +492,9 @@
       var gMingchao = findGame('mingchao');
       var gBengtie = findGame('bengtie');
       var gJuequling = findGame('juequling');
+      var gYihuan = findGame('yihuan');
 
-      var topRowHtml = renderHexCell(gMingchao);
+      var topRowHtml = renderHexCell(gMingchao) + (gYihuan ? renderHexCell(gYihuan) : '');
       var midRowHtml = renderHexCell(gBengtie) + centerHexHtml + renderHexCell(gJuequling);
 
       honeyWrapper.innerHTML = '' +
@@ -527,9 +529,9 @@
       hex.addEventListener('click', function () {
         var gameId = hex.getAttribute('data-game-id');
         var targetCard = document.querySelector('.track-card[data-track-id="' + gameId + '"]');
+        var nav = $('.nav');
+        var navH = nav ? nav.offsetHeight : 70;
         if (targetCard) {
-          var nav = $('.nav');
-          var navH = nav ? nav.offsetHeight : 70;
           var top = targetCard.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop) - navH - 12;
           window.scrollTo({
             top: top,
@@ -539,6 +541,17 @@
           setTimeout(function () {
             targetCard.classList.remove('is-highlighted');
           }, 1400);
+        } else {
+          var streamersSec = $('#streamers');
+          var targetTab = $('[data-filter="' + gameId + '"]');
+          if (targetTab) targetTab.click();
+          if (streamersSec) {
+            var sTop = streamersSec.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop) - navH - 10;
+            window.scrollTo({
+              top: sTop,
+              behavior: prefersReducedMotion() ? 'auto' : 'smooth'
+            });
+          }
         }
       });
     });

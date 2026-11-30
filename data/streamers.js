@@ -102,6 +102,26 @@ window.STREAMERS = [
     gameTrack: 'bengtie',
     gameName: '崩坏：星穹铁道'
   },
+  {
+    name: '乐崽喵',
+    tag: '二游赛道',
+    fans: '100+',
+    avatar: 'assets/avatars/10.png',
+    douyinUrl: '',
+    hue: 272,
+    gameTrack: 'yihuan',
+    gameName: '异环'
+  },
+  {
+    name: '绝区蛋',
+    tag: '二游赛道',
+    fans: '300+',
+    avatar: 'assets/avatars/11.png',
+    douyinUrl: '',
+    hue: 48,
+    gameTrack: 'juequling',
+    gameName: '绝区零'
+  },
 ];
 
 /* 孵化赋能四阶成长路径 */
@@ -175,11 +195,12 @@ window.CORE_GAME_TRACKS = [
   }
 ];
 
-/* 游戏孵化方向 · 蜂巢矩阵游戏池 (严格仅保留老板指定的这三大核心方向) */
+/* 游戏孵化方向 · 蜂巢矩阵游戏池 */
 window.HONEYCOMB_GAMES = [
   { id: 'mingchao', title: '鸣潮', icon: 'assets/games/official_mingchao.png', tag: '核心重点', isCore: true, accent: '#00D2BE' },
   { id: 'bengtie', title: '崩坏：星穹铁道', icon: 'assets/games/official_bengtie.png', tag: '核心重点', isCore: true, accent: '#F59E0B' },
-  { id: 'juequling', title: '绝区零', icon: 'assets/games/official_juequling.png', tag: '核心重点', isCore: true, accent: '#FACC15' }
+  { id: 'juequling', title: '绝区零', icon: 'assets/games/official_juequling.png', tag: '核心重点', isCore: true, accent: '#FACC15' },
+  { id: 'yihuan', title: '异环', icon: 'assets/games/yihuan.svg', tag: '新锐赛道', isCore: true, accent: '#A855F7' }
 ];
 
 /* 行业洞察与开播复盘指南 */

@@ -11,7 +11,7 @@ const data = read('data/streamers.js');
 const app = read('assets/app.js');
 const styles = read('assets/styles.css');
 
-const expectedNames = ['旧雨', '达令', '晔冬', '澈澈', '西巴老马', '小土豆', '狼颜知己', '淡蓝君', '所有美好的故事'];
+const expectedNames = ['旧雨', '达令', '晔冬', '澈澈', '西巴老马', '小土豆', '狼颜知己', '淡蓝君', '所有美好的故事', '乐崽喵', '绝区蛋'];
 
 assert.match(index, /assets\/lananhuyu-mark\.jpg/, '页面必须使用真实 Logo 图形素材');
 assert.ok(index.includes('蓝桉互娱') && !index.includes('蓝岸互娱'), '页面品牌名必须统一为蓝桉互娱');
@@ -27,7 +27,7 @@ for (const name of expectedNames) {
   assert.ok(data.includes(`name: '${name}'`), `主播名单缺少：${name}`);
 }
 
-assert.equal((data.match(/name: '/g) || []).length, expectedNames.length, '主播数量必须正好是 9 位');
+assert.equal((data.match(/name: '/g) || []).length, expectedNames.length, '主播数量必须正好是 11 位');
 assert.ok(data.includes('douyinUrl'), '主播数据必须把抖音链接作为独立字段');
 assert.equal((data.match(/avatar: 'assets\/avatars\/\d{2}\.png'/g) || []).length, expectedNames.length, '每位主播必须配置对应头像');
 for (let i = 1; i <= expectedNames.length; i += 1) {
@@ -52,7 +52,9 @@ const expectedFans = {
   '小土豆': '1w+',
   '狼颜知己': '2w+',
   '淡蓝君': '3w+',
-  '所有美好的故事': '1.5w+'
+  '所有美好的故事': '1.5w+',
+  '乐崽喵': '100+',
+  '绝区蛋': '300+'
 };
 for (const [name, fans] of Object.entries(expectedFans)) {
   assert.ok(data.includes(`fans: '${fans}'`), `${name} 必须正确配置粉丝区间 ${fans}`);
