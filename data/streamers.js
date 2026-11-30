@@ -15,7 +15,7 @@ window.STREAMERS = [
   {
     name: '旧雨',
     tag: '二游赛道',
-    fans: '8w+',
+    fans: '9.1w+',
     avatar: 'assets/avatars/01.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAA9znWandRWvOfNJl03sycyqJ7wn86lrwORvob7eFxOeg0sN_lOxoccU3Nj4W8RCxl?from_tab_name=main',
     hue: 205,
@@ -25,7 +25,7 @@ window.STREAMERS = [
   {
     name: '达令',
     tag: '二游赛道',
-    fans: '3.5w+',
+    fans: '3.9w+',
     avatar: 'assets/avatars/02.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAASCuKFvRProSJyUVIoFELYBNIrxZLGamWCa_zjn-xeWBfwWsWVCyxeI8_FNfeh7FU?from_tab_name=main',
     hue: 196,
@@ -35,7 +35,7 @@ window.STREAMERS = [
   {
     name: '晔冬',
     tag: '二游赛道',
-    fans: '2.5w+',
+    fans: '3w+',
     avatar: 'assets/avatars/03.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAAB52MqCSJTNJOKwoRdW2oQ7jHJCW_M7MFnrNW4F5RGbfKXSo-gP3k4lQdGaPQ_USb?from_tab_name=main&vid=7683841790545235226',
     hue: 190,
@@ -45,7 +45,7 @@ window.STREAMERS = [
   {
     name: '澈澈',
     tag: '二游赛道',
-    fans: '4w+',
+    fans: '5.3w+',
     avatar: 'assets/avatars/04.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAA6b4gLvicaVr90PJeUkwuR_7WLMPyBJJz0th-Z7tHVV4QuLS_KHrXp1_ZQuxkV5a4?from_tab_name=main',
     hue: 198,
@@ -55,7 +55,7 @@ window.STREAMERS = [
   {
     name: '西巴老马',
     tag: '二游赛道',
-    fans: '1w+',
+    fans: '1.6w+',
     avatar: 'assets/avatars/05.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAAjc9iBYbAywtEYXWkivWagx9XQx8Th_UOFl43SteOXdM?from_tab_name=main',
     hue: 208,
@@ -65,7 +65,7 @@ window.STREAMERS = [
   {
     name: '小土豆',
     tag: '二游赛道',
-    fans: '1w+',
+    fans: '1.5w+',
     avatar: 'assets/avatars/06.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAAJNJoJ9b9yCg2IcsGTdi7m_kEMmiJYGi37GuBNP4MuQ6DVEkADre_5C4hF6PYR-Nv?from_tab_name=main',
     hue: 192,
@@ -75,7 +75,7 @@ window.STREAMERS = [
   {
     name: '狼颜知己',
     tag: '二游赛道',
-    fans: '2w+',
+    fans: '2.8w+',
     avatar: 'assets/avatars/07.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAA9klNarDqgqhk0B-j-MgQBLmhG8YUXlocZBdaDfAKxF8?from_tab_name=main',
     hue: 45,
@@ -95,7 +95,7 @@ window.STREAMERS = [
   {
     name: '所有美好的故事',
     tag: '二游赛道',
-    fans: '1.5w+',
+    fans: '1.9w+',
     avatar: 'assets/avatars/09.png',
     douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAATiMc1e27EPmMPI1Ka6iL7dzwOBfJsmjl2OVAe1uZXf4Ni3GhAHofA3EXAjfIRwtn?from_tab_name=main',
     hue: 28,
@@ -105,9 +105,9 @@ window.STREAMERS = [
   {
     name: '乐崽喵',
     tag: '二游赛道',
-    fans: '100+',
+    fans: '1w+',
     avatar: 'assets/avatars/10.png',
-    douyinUrl: '',
+    douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAAgdqk0B1mx9I44BNgiERusku482TAiy61Xta74IwM1GB7N0FneXKaTgtchV2gJhXk?from_tab_name=main',
     hue: 272,
     gameTrack: 'yihuan',
     gameName: '异环'
@@ -115,9 +115,9 @@ window.STREAMERS = [
   {
     name: '绝区蛋',
     tag: '二游赛道',
-    fans: '300+',
+    fans: '4.7w+',
     avatar: 'assets/avatars/11.png',
-    douyinUrl: '',
+    douyinUrl: 'https://www.douyin.com/user/MS4wLjABAAAAYhVD9Y_rn1aaTQUlSpgrNNWp-wl4107sMd7HfFBVCyjE4XJj52jCWBjFiBJiRZzf?from_tab_name=main',
     hue: 48,
     gameTrack: 'juequling',
     gameName: '绝区零'

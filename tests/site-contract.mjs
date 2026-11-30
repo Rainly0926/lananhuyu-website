@@ -42,19 +42,21 @@ assert.ok(data.includes('https://www.douyin.com/user/MS4wLjABAAAAJNJoJ9b9yCg2Ics
 assert.ok(data.includes('https://www.douyin.com/user/MS4wLjABAAAA9klNarDqgqhk0B-j-MgQBLmhG8YUXlocZBdaDfAKxF8?from_tab_name=main'), '狼颜知己必须配置指定抖音主页');
 assert.ok(data.includes('https://www.douyin.com/user/MS4wLjABAAAAuybatW8zT5YidurxFJBVsXZ8yNSEHNquKBh1gXhI_xw?from_tab_name=main'), '淡蓝君必须配置指定抖音主页');
 assert.ok(data.includes('https://www.douyin.com/user/MS4wLjABAAAATiMc1e27EPmMPI1Ka6iL7dzwOBfJsmjl2OVAe1uZXf4Ni3GhAHofA3EXAjfIRwtn?from_tab_name=main'), '所有美好的故事必须配置指定抖音主页');
+assert.ok(data.includes('https://www.douyin.com/user/MS4wLjABAAAAgdqk0B1mx9I44BNgiERusku482TAiy61Xta74IwM1GB7N0FneXKaTgtchV2gJhXk?from_tab_name=main'), '乐崽喵必须配置指定抖音主页');
+assert.ok(data.includes('https://www.douyin.com/user/MS4wLjABAAAAYhVD9Y_rn1aaTQUlSpgrNNWp-wl4107sMd7HfFBVCyjE4XJj52jCWBjFiBJiRZzf?from_tab_name=main'), '绝区蛋必须配置指定抖音主页');
 
 const expectedFans = {
-  '旧雨': '8w+',
-  '达令': '3.5w+',
-  '晔冬': '2.5w+',
-  '澈澈': '4w+',
-  '西巴老马': '1w+',
-  '小土豆': '1w+',
-  '狼颜知己': '2w+',
+  '旧雨': '9.1w+',
+  '达令': '3.9w+',
+  '晔冬': '3w+',
+  '澈澈': '5.3w+',
+  '西巴老马': '1.6w+',
+  '小土豆': '1.5w+',
+  '狼颜知己': '2.8w+',
   '淡蓝君': '3w+',
-  '所有美好的故事': '1.5w+',
-  '乐崽喵': '100+',
-  '绝区蛋': '300+'
+  '所有美好的故事': '1.9w+',
+  '乐崽喵': '1w+',
+  '绝区蛋': '4.7w+'
 };
 for (const [name, fans] of Object.entries(expectedFans)) {
   assert.ok(data.includes(`fans: '${fans}'`), `${name} 必须正确配置粉丝区间 ${fans}`);
